@@ -6,8 +6,6 @@ The checkout started as a stock Next.js app. The audit covers the public Rebulk 
 
 **The proposed product and navigation changes are 9/10.** Consolidating Products and Solutions is the strongest call. A terminal operator should be able to start from their job and reach the right tool without deciding which of two company-defined menus describes it. Keep the full catalog on the platform page, where it answers a different question.
 
-The weakest assumption is that every solution needs a stat at the top. A precise number from another workflow can sound like a promise for the current one. The case studies support an invoice rollout time at TransloadX, a report of weekly hours saved at Usher, and measurement accuracy for named use cases. They do not supply a public baseline for every audience or a customer dollar-savings figure.
-
 ## P0 · Finding a facility or rail service
 
 | Existing implementation | Problem for the visitor | Revision |
