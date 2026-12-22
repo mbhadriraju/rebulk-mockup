@@ -1,69 +1,46 @@
 import Image from "next/image";
+import { CustomerLogos } from "./components/site";
+import { Action, DemoBand, Metrics, ProductCatalog, SectionHeading, SolutionCards, StoryCards, press } from "./components/ui";
+import { outcomes, stories } from "./content/stories";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+  return <>
+    <section className="home-mast">
+      <div className="hero">
+        <div className="hero-visual">
+          <Image loading="eager" fetchPriority="high" src="/media/rail-transload-depot.jpg" fill sizes="(max-width: 760px) 100vw, 66vw" alt="Aerial view of railcars staged in a freight yard" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="shell hero-inner">
+          <div className="hero-copy">
+            <h1>Software for <span>rail and bulk</span> operations</h1>
+            <p>Track railcars and trucks, manage bulk inventory, and bill customers from the same record.</p>
+            <div className="actions"><Action href="/contact">Book a demo</Action><Action href="/platform" secondary>Explore the platform</Action></div>
+            <p className="hero-note">30 minutes with a founder. No onboarding fee.</p>
+          </div>
         </div>
-      </main>
-    </div>
-  );
+      </div>
+      <div className="shell"><CustomerLogos /></div>
+      <section className="press-strip" aria-labelledby="press-label"><div className="shell press-inner">
+        <h2 id="press-label">As seen in</h2>
+        {press.map(({ name, file, href }) => <a href={href} key={name}><Image src={`/media/${file}`} width={160} height={42} alt={name} /></a>)}
+      </div></section>
+    </section>
+    <section id="solutions" className="section"><div className="shell">
+      <SectionHeading eyebrow="Solutions" title="Built for the work you do." description="Find the tools for your part of the move." />
+      <SolutionCards />
+    </div></section>
+    <section className="section surface"><div className="shell split-section">
+      <div><SectionHeading eyebrow="Rebulk Platform" title="From the yard to the invoice." description="Start with one product. Add others when you need them, and they'll use the same car, shipment, and billing records." /><Action href="/platform" secondary>View the platform</Action></div>
+      <ProductCatalog name="home-platform" />
+    </div></section>
+    <section className="section results-section"><div className="shell">
+      <SectionHeading eyebrow="Customer results" title="What changed at work." />
+      <Metrics entries={outcomes} />
+    </div></section>
+    <section className="section story-section"><div className="shell">
+      <SectionHeading title="Customer stories"><Action href="/customer-stories" secondary>All customer stories</Action></SectionHeading>
+      <StoryCards entries={stories.slice(0, 3)} />
+    </div></section>
+    <DemoBand />
+  </>;
 }
