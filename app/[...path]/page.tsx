@@ -3,13 +3,14 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { Suspense } from "react";
 import { DirectoryPage, ListingPage, railRoot, transloadRoot } from "../components/directories";
 import { Comparison, Customers, CustomerStory, Platform, ProductPage, SolutionPage } from "../components/marketing";
-import { Company, Integrations, ResourcePage } from "../components/resources";
+import { Company, Technology, Integrations, ResourcePage } from "../components/resources";
 import { listings } from "../content/directory";
 import { productHref, products, solutions } from "../content/platform";
 import { stories, storyHref } from "../content/stories";
 
 const entries = new Map(listings.map((entry) => [entry.path, entry]));
 const fixedRoutes = new Map([
+  ["/technology", "Technology"],
   ["/platform", "Rebulk Platform"],
   [transloadRoot, "Transload Facility Directory"],
   [`${transloadRoot}/canada`, "Canada Transload Facility Directory"],
@@ -81,6 +82,7 @@ async function RoutedPage({ params }: Props) {
   if (product) return <ProductPage product={product} />;
 
   switch (url) {
+    case "/technology": return <Technology />;
     case "/platform": return <Platform />;
     case transloadRoot: return <DirectoryPage kind="transload" />;
     case `${transloadRoot}/canada`: return <DirectoryPage kind="transload" canada />;

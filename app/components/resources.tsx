@@ -1,3 +1,4 @@
+import { bookingUrl } from "../content/booking";
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "./icons";
@@ -28,7 +29,7 @@ function ResourceLinks({ entries }: { entries: Resource[] }) {
 
 export function ResourcePage({ page }: { page: string }) {
   if (page === "blog") return <>
-    <PageIntro title="Blog" description="Practical guides, research, and whitepapers for rail and bulk teams." />
+    <PageIntro title="Blog" description="Read how rail and bulk teams handle common problems, from tracking a late car to checking a delay charge." />
     <section className="section compact"><div className="shell"><SectionHeading title="Guides" /><ResourceLinks entries={articles} /><p className="source-note"><a className="text-link" href={`${production}/blog`}>Full article archive <Icon name="diagonal" size={16} /></a></p></div></section>
     <section id="whitepapers" className="section compact surface"><div className="shell"><SectionHeading title="Whitepapers & research" /><ResourceLinks entries={papers} /></div></section>
   </>;
@@ -43,7 +44,7 @@ export function ResourcePage({ page }: { page: string }) {
     <PageIntro title="Rebulk for shippers" description="See car status, inventory, and shipment paperwork at the terminals you use."><Action href={`${production}/for-shippers`} external>Explore the shipper portal</Action><Action href="/transload-facilities" secondary>Find a facility</Action></PageIntro>
   </>;
   return <>
-    <PageIntro title="Resources" description="Guides, calculators, and directories for people who move bulk freight." />
+    <PageIntro title="Resources" description="Use these guides, calculators and directories to plan a shipment, find a service provider or check a cost." />
     <section className="section compact"><div className="shell"><ResourceLinks entries={[
       { label: "Blog & whitepapers", href: "/blog", description: "Read practical rail and bulk guides and browse Rebulk's research." },
       { label: "Free tools", href: "/tools", description: "Plan a shipment, estimate stockpile volume, or check demurrage." },
@@ -56,23 +57,39 @@ export function ResourcePage({ page }: { page: string }) {
 }
 
 const hardware = [
-  ["Truck scales", "Connect supported Fairbanks scales to write weights and tickets to the shipment."],
-  ["LiDAR and depth cameras", "Use compatible sensors to measure pile volume or track changes in material levels."],
-  ["Standard cameras", "Connect compatible cameras for asset and site monitoring."],
+  ["Truck scales", "When a truck crosses a supported Fairbanks scale, Rebulk can attach its weight and ticket to the shipment. The office can check the original weight before billing."],
+  ["LiDAR and depth cameras", "Compatible sensors measure the volume of a stockpile or the level of material in storage. Teams can compare readings over time to see how much stock remains."],
+  ["Standard cameras", "Connect a compatible camera to check equipment or activity at a facility. During a demo, we can review which areas your existing cameras cover."],
 ];
 
 const software = [
-  ["Accounting", "Send billing records to QuickBooks and other supported accounting workflows."],
-  ["Railroad and carrier feeds", "Pull shipment documents and car events into the right record."],
-  ["Document intake", "Read weights, car numbers, and other fields from uploaded paperwork."],
-  ["APIs and webhooks", "Connect your internal software to Rebulk."],
+  ["Accounting", "Send billing records to QuickBooks so the accounting team can use the charges recorded by operations. We can review other accounting systems with you during a demo."],
+  ["Railroad and carrier feeds", "Updates from railroads and carriers bring movement details and shipping documents into Rebulk. Staff can check a car’s progress alongside its paperwork."],
+  ["Document intake", "Rebulk can read car numbers and weights from uploaded documents. Staff can review those details against the shipment before using them for billing."],
+  ["APIs and webhooks", "Your software team can connect internal systems to Rebulk to exchange information. A webhook lets one system notify another when a particular event occurs."],
 ];
+
+export function Technology() {
+  return <>
+    <PageIntro title="How Rebulk connects your operation" description="Sales teams track leads, crews record moves and repairs, and dispatchers follow loads. The office can check tickets and field reports before billing.">
+      <Action href={bookingUrl} external>Book a demo</Action><Action href="/platform#products" secondary>Explore products</Action>
+    </PageIntro>
+    <section className="section compact"><div className="shell">
+      <SectionHeading title="Connect your existing equipment and software" />
+      <div className="link-grid">
+        <Link href="/integrations/software"><strong>Software integrations</strong><Icon name="arrow" /><span>Bring in rail events and send billing records to accounting.</span></Link>
+        <Link href="/integrations/hardware"><strong>Hardware integrations</strong><Icon name="arrow" /><span>Capture weights and measurements from scales, cameras and sensors.</span></Link>
+      </div>
+    </div></section>
+    <div id="automation"><DemoBand title="Custom software and document automation" description="Show us a recurring handoff, like matching incoming waybills to shipments. We’ll discuss what can be automated." /></div>
+  </>;
+}
 
 export function Integrations({ type }: { type: "hardware" | "software" }) {
   const isHardware = type === "hardware";
   return <>
     <PageIntro title={isHardware ? "Hardware integrations" : "Software integrations"} description={isHardware ? "Use compatible scales, sensors, and cameras you already have. Rebulk can also help set up new equipment." : "Connect accounting, railroad feeds, and the software your team already uses."}>
-      <Action href="/contact">Check your setup</Action>
+      <Action href={bookingUrl} external>Book a demo</Action>
       <Action href={`/integrations/${isHardware ? "software" : "hardware"}`} secondary>{isHardware ? "Software integrations" : "Hardware integrations"}</Action>
     </PageIntro>
     <section className="section compact"><div className="shell"><SectionHeading title={isHardware ? "Supported hardware" : "What you can connect"} /><div className="change-grid">
@@ -85,7 +102,7 @@ export function Integrations({ type }: { type: "hardware" | "software" }) {
 export function Company({ page }: { page: string }) {
   if (page === "contact") return <>
     <PageIntro title="Book a demo" description="Bring an example from your yard, fleet, or terminal. A Rebulk founder will walk through it with you on a 30-minute call.">
-      <Action href={`${production}/contact`} external>Open Rebulk&apos;s booking calendar</Action>
+      <Action href={bookingUrl} external>Open Rebulk&apos;s booking calendar</Action>
       <Action href="mailto:founders@rebulk.com" secondary external>Email Rebulk</Action>
     </PageIntro>
     <section className="section compact"><div className="shell article"><h2>What happens next</h2><p>Tell us how a car, truckload, or invoice moves through your operation today. If you decide to go ahead, Rebulk sets up the workflow with your team.</p><p>There&apos;s no onboarding fee. Billing starts at go-live.</p></div></section>

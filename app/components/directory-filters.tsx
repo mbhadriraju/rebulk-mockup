@@ -1,11 +1,16 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { memo, useState } from "react";
 import type { DirectoryKind, Listing } from "../content/directory";
 import metroListings from "../content/metro-snapshot.json";
 import { Icon } from "./icons";
+
+const CoverageMap = memo(dynamic(() => import("./coverage-map"), { ssr: false }),
+  (prev, next) => prev.results.length === next.results.length &&
+    prev.results.every((row, i) => row === next.results[i]));
 
 const pageSize = 15;
 const live = "https://rebulk.com";
@@ -84,7 +89,7 @@ export function DirectoryFilters({ entries, kind, regions, fullPath, defaultCoun
   const livePath = isRail ? fullPath : metroPaths.size ? `${fullPath}/near/${metro}` : country === "CA" ? `${fullPath}/canada` : fullPath;
 
   return <>
-    <div className="directory-coverage"><span>Directory snapshot</span><a href={`${live}${livePath}`} className="text-link">Full live directory <Icon name="diagonal" size={14} /></a></div>
+    <div className="directory-coverage"><a className="text-link" href="#coverage">Map of directory snapshot</a><a href={`${live}${livePath}`} className="text-link">Full live directory <Icon name="diagonal" size={14} /></a></div>
     {!isRail && <div className="browse-options">
       <label>Browse the directory
         <select value="" onChange={(event) => {
@@ -147,5 +152,11 @@ export function DirectoryFilters({ entries, kind, regions, fullPath, defaultCoun
         <p className="source-note">Confirm availability, rail access, and certification with the operator before booking.</p>
       </div>
     </div>
+    <div id="coverage"><CoverageMap results={results} /></div>
+    <nav aria-label="More directory options" className="directory-more">
+      <a className="text-link" href={`${live}${fullPath}${!isRail && country === "CA" ? "/canada" : ""}/map`}>Full live map <Icon name="diagonal" size={16} /></a>
+      {!isRail && <a className="text-link" href={`${live}${fullPath}/claim`}>Claim a facility <Icon name="diagonal" size={16} /></a>}
+      <Link className="text-link" href={isRail ? "/solutions/railroads" : "/solutions/transloaders"}>Software for {isRail ? "railroads" : "transloaders"} <Icon name="arrow" size={16} /></Link>
+    </nav>
   </>;
 }

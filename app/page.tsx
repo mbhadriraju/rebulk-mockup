@@ -1,3 +1,4 @@
+import { bookingUrl } from "./content/booking";
 import Image from "next/image";
 import { CustomerLogos } from "./components/site";
 import { Action, DemoBand, Metrics, ProductCatalog, SectionHeading, SolutionCards, StoryCards, press } from "./components/ui";
@@ -14,11 +15,14 @@ export default function Home() {
           <div className="hero-copy">
             <h1>Software for <span>rail and bulk</span> operations</h1>
             <p>Track railcars and trucks, manage bulk inventory, and bill customers from the same record.</p>
-            <div className="actions"><Action href="/contact">Book a demo</Action><Action href="/platform" secondary>Explore the platform</Action></div>
-            <p className="hero-note">30 minutes with a founder. No onboarding fee.</p>
+            <div className="actions"><Action href={bookingUrl} external>Book a demo</Action><Action href="/platform" secondary>Explore the platform</Action></div>
+            <p className="hero-note">You’ll meet with a founder for 30 minutes.</p>
           </div>
         </div>
       </div>
+      <section className="shell results-section" aria-label="Customer-reported results">
+        <Metrics entries={outcomes} />
+      </section>
       <div className="shell"><CustomerLogos /></div>
       <section className="press-strip" aria-labelledby="press-label"><div className="shell press-inner">
         <h2 id="press-label">As seen in</h2>
@@ -26,16 +30,12 @@ export default function Home() {
       </div></section>
     </section>
     <section id="solutions" className="section"><div className="shell">
-      <SectionHeading eyebrow="Solutions" title="Built for the work you do." description="Find the tools for your part of the move." />
+      <SectionHeading eyebrow="Solutions" title="Built for the work you do." description="Choose your industry to see how Rebulk helps your team plan work, track freight and bill customers." />
       <SolutionCards />
     </div></section>
     <section className="section surface"><div className="shell split-section">
-      <div><SectionHeading eyebrow="Rebulk Platform" title="From the yard to the invoice." description="Start with one product. Add others when you need them, and they'll use the same car, shipment, and billing records." /><Action href="/platform" secondary>View the platform</Action></div>
+      <div><SectionHeading eyebrow="Rebulk Platform" title="Explore Rebulk products" description="Open a product to browse its features and follow an example from a typical workday." /><Action href="/platform" secondary>View the platform</Action></div>
       <ProductCatalog name="home-platform" />
-    </div></section>
-    <section className="section results-section"><div className="shell">
-      <SectionHeading eyebrow="Customer results" title="What changed at work." />
-      <Metrics entries={outcomes} />
     </div></section>
     <section className="section story-section"><div className="shell">
       <SectionHeading title="Customer stories"><Action href="/customer-stories" secondary>All customer stories</Action></SectionHeading>

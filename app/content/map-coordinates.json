@@ -1,0 +1,2858 @@
+{
+  "/transload-facilities/colorado/mcdonald-farms-enterprises-franklin-street-terminal": [
+    39.794435661028,
+    -104.968667743599
+  ],
+  "/transload-facilities/florida/c-c-bulk-liquid-transfer": [
+    30.42903,
+    -81.56841
+  ],
+  "/transload-facilities/georgia/venezia-transport-services-inc": [
+    33.91767,
+    -84.23655
+  ],
+  "/transload-facilities/indiana/venezia-transport-services": [
+    39.76072,
+    -86.19692
+  ],
+  "/transload-facilities/kentucky/usher-transport-martts": [
+    38.21629,
+    -85.80962
+  ],
+  "/transload-facilities/massachusetts/transloadx-framingham-boston-reload-yard": [
+    42.26432,
+    -71.42041
+  ],
+  "/transload-facilities/new-jersey/venezia-transport-services": [
+    40.57271,
+    -74.40005
+  ],
+  "/transload-facilities/pennsylvania/venezia-transport-services-inc-c-o-phoenix-rail": [
+    40.6335,
+    -75.3952
+  ],
+  "/rail-service-providers/alberta/calgary-l-g-inc": [
+    51.05011,
+    -114.08529
+  ],
+  "/transload-facilities/canada/alberta/5-suns-transloading": [
+    49.729229,
+    -112.616859
+  ],
+  "/rail-service-providers/alberta/platinum-solutions-ltd": [
+    53.36683,
+    -113.73533
+  ],
+  "/transload-facilities/canada/alberta/active-warehousing-inc-edmonton": [
+    53.587029,
+    -113.575188
+  ],
+  "/transload-facilities/canada/alberta/cpkc-edmonton-south-ed-arrow": [
+    53.496971,
+    -113.488998
+  ],
+  "/rail-service-providers/alberta/gatx-corporation-edmonton": [
+    53.55014,
+    -113.46871
+  ],
+  "/transload-facilities/canada/alberta/kleysen-group-edmonton": [
+    53.580118,
+    -113.323187
+  ],
+  "/rail-service-providers/alberta/procor-limited": [
+    53.55014,
+    -113.46871
+  ],
+  "/transload-facilities/canada/alberta/recycle-west-rail-transload-edmonton": [
+    53.503855,
+    -113.386445
+  ],
+  "/transload-facilities/canada/alberta/transx-edmonton": [
+    53.568889,
+    -113.653248
+  ],
+  "/transload-facilities/canada/alberta/trendwood-ltd": [
+    53.574066,
+    -113.308907
+  ],
+  "/transload-facilities/canada/alberta/cn-distribution-centre-edson-ab": [
+    53.580056,
+    -116.432292
+  ],
+  "/transload-facilities/canada/alberta/cn-distribution-centre-fort-mcmurray-ab": [
+    56.677717,
+    -111.34341
+  ],
+  "/transload-facilities/canada/alberta/cn-distribution-centre-scotford-ab": [
+    53.774549,
+    -113.082143
+  ],
+  "/transload-facilities/canada/alberta/cpkc-scotford-arrow": [
+    53.783427,
+    -112.977966
+  ],
+  "/transload-facilities/canada/alberta/gold-creek-reload": [
+    54.887003,
+    -118.66076
+  ],
+  "/transload-facilities/canada/alberta/grande-prairie-regional-logistics-park": [
+    55.226715,
+    -118.789883
+  ],
+  "/transload-facilities/canada/alberta/side-group-rail-gp-reload": [
+    55.16489,
+    -118.7788
+  ],
+  "/transload-facilities/canada/alberta/agrocorp-processing-ltd-central-alberta-transloading-terminal": [
+    52.026968,
+    -113.954759
+  ],
+  "/transload-facilities/canada/alberta/vip-rail-alberta-midland": [
+    53.783223,
+    -112.851906
+  ],
+  "/transload-facilities/canada/alberta/custom-bulk-services-inc": [
+    52.134138,
+    -113.875724
+  ],
+  "/rail-service-providers/alberta/caltrax-inc-raymond": [
+    49.46382,
+    -112.66024
+  ],
+  "/transload-facilities/canada/alberta/transmark-ltd": [
+    49.593906,
+    -112.642224
+  ],
+  "/rail-service-providers/alaska/alaska-railroad-corporation": [
+    61.17425,
+    -149.284329
+  ],
+  "/transload-facilities/alabama/lineage-logistics": [
+    33.99908,
+    -86.115
+  ],
+  "/transload-facilities/alabama/dc-warehouse-llc": [
+    33.54963,
+    -86.80637
+  ],
+  "/transload-facilities/alabama/goggin-warehousing-llc": [
+    33.51509,
+    -86.87423
+  ],
+  "/transload-facilities/alabama/industrial-chemicals-inc": [
+    33.519,
+    -86.8014
+  ],
+  "/transload-facilities/alabama/lincoln-terminal-company-birmingham-unit-train-terminal": [
+    33.519,
+    -86.8014
+  ],
+  "/transload-facilities/alabama/pegasus-national-inc": [
+    33.5438,
+    -86.78876
+  ],
+  "/transload-facilities/alabama/savage-services": [
+    33.55802,
+    -86.79606
+  ],
+  "/transload-facilities/alabama/transflo-alabama-birmingham-terminal": [
+    33.56358,
+    -86.78519
+  ],
+  "/rail-service-providers/alabama/progress-rail-services-boaz": [
+    34.19902,
+    -86.155151
+  ],
+  "/rail-service-providers/alabama/frit-railcar": [
+    31.109175,
+    -87.076583
+  ],
+  "/transload-facilities/alabama/sequatchie-valley-switching-company-bridgeport-team-track": [
+    34.948580660442,
+    -85.712055792186
+  ],
+  "/rail-service-providers/alabama/transportation-service-inc": [
+    33.122319,
+    -86.745644
+  ],
+  "/transload-facilities/alabama/transportation-services-inc": [
+    33.102592833431,
+    -86.756932911816
+  ],
+  "/rail-service-providers/alabama/wheelworx-llc": [
+    33.122319,
+    -86.745644
+  ],
+  "/transload-facilities/alabama/baldwin-transfer": [
+    30.75378,
+    -88.07169
+  ],
+  "/rail-service-providers/alabama/cf-rail-services-llc": [
+    31.097269,
+    -88.249843
+  ],
+  "/transload-facilities/alabama/gulf-coast-transload-of-alabama": [
+    30.901267,
+    -88.017414
+  ],
+  "/transload-facilities/alabama/superior-carriers": [
+    30.901267,
+    -88.017414
+  ],
+  "/transload-facilities/alabama/decatur-river-port": [
+    34.653349050048,
+    -87.069687327337
+  ],
+  "/rail-service-providers/alabama/psc-group": [
+    34.572995,
+    -86.989901
+  ],
+  "/transload-facilities/alabama/superior-inland-terminals-demopolis-terminal": [
+    32.511559604952,
+    -87.862334780893
+  ],
+  "/transload-facilities/alabama/pacific-steel-recycling": [
+    33.69451,
+    -87.02576
+  ],
+  "/transload-facilities/alabama/dothan-warehouse": [
+    31.257149565755,
+    -85.406748184075
+  ],
+  "/transload-facilities/alabama/session-peanuts": [
+    31.32587,
+    -85.86304
+  ],
+  "/transload-facilities/alabama/alabama-interforest-products": [
+    31.85356,
+    -85.14727
+  ],
+  "/transload-facilities/alabama/mineral-mfg-corp": [
+    31.905063,
+    -85.165605
+  ],
+  "/rail-service-providers/alabama/mccord-tie-and-timber-inc": [
+    34.377019,
+    -86.909547
+  ],
+  "/transload-facilities/alabama/patriot-rail-port-of-florence-al": [
+    34.79157,
+    -87.66872
+  ],
+  "/transload-facilities/alabama/port-of-florence-florence-lauderdale-county-port-authority": [
+    34.79157,
+    -87.66872
+  ],
+  "/transload-facilities/alabama/ys-inc": [
+    34.436792,
+    -85.712394
+  ],
+  "/transload-facilities/alabama/alabama-tennessee-river-railway-llc-omnitrax-gadsden-transload": [
+    34.01852,
+    -86.06271
+  ],
+  "/transload-facilities/alabama/gadsden-industrial-park": [
+    34.018326259045,
+    -86.043578310087
+  ],
+  "/transload-facilities/alabama/r-j-corman-gadsden-yard-glencoe-al": [
+    33.96936,
+    -85.93692
+  ],
+  "/transload-facilities/alabama/guntersville-terminal": [
+    34.356991546537,
+    -86.291997220086
+  ],
+  "/transload-facilities/alabama/huntsville-madison-county-railroad-authority": [
+    34.72817,
+    -86.59561
+  ],
+  "/rail-service-providers/alabama/griffin-railcar-services": [
+    33.580169,
+    -86.127876
+  ],
+  "/rail-service-providers/alabama/birmingham-rail": [
+    33.426005,
+    -86.926103
+  ],
+  "/transload-facilities/alabama/ale-transload-alabama-export-railroad-mississippi-export-railroad": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/automobile-international-terminal": [
+    30.6959,
+    -88.0434
+  ],
+  "/rail-service-providers/alabama/central-gulf-railcar-services-l-l-c": [
+    30.668246,
+    -88.107853
+  ],
+  "/transload-facilities/alabama/cg-railway-mobile-rail-ferry-terminal": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/cooper-t-smith-pig-iron-dock": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/csa-port-of-mobile-terminal-operations": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/harcros-chemicals-mobile-terminal": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/mcduffie-coal-terminal": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/meador-warehousing-distribution": [
+    30.75144,
+    -88.07598
+  ],
+  "/transload-facilities/alabama/merchants-transfer-company": [
+    30.6959,
+    -88.0434
+  ],
+  "/transload-facilities/alabama/seaonus-refrigerated-services": [
+    30.6959,
+    -88.0434
+  ],
+  "/rail-service-providers/alabama/stella-jones-corporation-montevallo": [
+    33.126053,
+    -86.847702
+  ],
+  "/rail-service-providers/alabama/knox-kershaw-inc": [
+    32.348503,
+    -86.267307
+  ],
+  "/transload-facilities/alabama/superior-inland-terminals-montgomery-terminal": [
+    32.351690914821,
+    -86.3511310944
+  ],
+  "/transload-facilities/alabama/transflo-alabama-montgomery-terminal": [
+    32.3733,
+    -86.34871
+  ],
+  "/transload-facilities/alabama/nwa-llc": [
+    32.978853,
+    -87.615134
+  ],
+  "/transload-facilities/alabama/port-birmingham": [
+    33.572984867042,
+    -87.111906880684
+  ],
+  "/transload-facilities/alabama/angler-rail-transloading-facility": [
+    33.776161821455,
+    -86.036249076033
+  ],
+  "/rail-service-providers/alabama/alabama-railcar-services-inc": [
+    31.451615,
+    -85.645035
+  ],
+  "/transload-facilities/alabama/pennco-warehouse-inc": [
+    32.226245,
+    -88.0931
+  ],
+  "/rail-service-providers/alabama/first-flare-and-repair-llc": [
+    34.757019,
+    -87.697085
+  ],
+  "/transload-facilities/alabama/bh-transfer": [
+    33.171675,
+    -86.271257
+  ],
+  "/transload-facilities/alabama/heritage-freight-warehousing-logistics": [
+    33.171675,
+    -86.271257
+  ],
+  "/transload-facilities/alabama/heniff-tanner-facility": [
+    34.713037,
+    -86.989152
+  ],
+  "/rail-service-providers/alabama/chart-inc": [
+    30.538686,
+    -88.187573
+  ],
+  "/rail-service-providers/alabama/chart-inc-theodore-mit": [
+    30.538686,
+    -88.187573
+  ],
+  "/transload-facilities/alabama/millard-maritime": [
+    30.5335747958,
+    -88.103982320227
+  ],
+  "/transload-facilities/alabama/industrial-warehouse-services": [
+    33.14705,
+    -87.53185
+  ],
+  "/transload-facilities/arkansas/natural-minerals-batesville": [
+    35.782614,
+    -91.63519
+  ],
+  "/transload-facilities/arkansas/g-d-trucking-inc": [
+    35.39763,
+    -94.41827
+  ],
+  "/transload-facilities/arkansas/griffin-river-terminal": [
+    34.48245,
+    -90.60972
+  ],
+  "/transload-facilities/arkansas/smart-warehousing": [
+    34.87777,
+    -92.13894
+  ],
+  "/transload-facilities/arkansas/arkansas-transload": [
+    34.439,
+    -92.88713
+  ],
+  "/transload-facilities/arkansas/arrow-reload": [
+    33.624951,
+    -91.794845
+  ],
+  "/transload-facilities/canada/british-columbia/bas-distribution-centre-ltd": [
+    49.195,
+    -122.963568
+  ],
+  "/transload-facilities/canada/british-columbia/cpkc-campbell-creek-arrow": [
+    50.655114,
+    -120.051683
+  ],
+  "/transload-facilities/canada/british-columbia/cpkc-coquitlam-arrow": [
+    49.257689,
+    -122.758386
+  ],
+  "/transload-facilities/canada/british-columbia/bulk-specialty-inc": [
+    49.183219,
+    -122.676621
+  ],
+  "/transload-facilities/canada/british-columbia/transx-vancouver": [
+    49.225979,
+    -122.884181
+  ],
+  "/transload-facilities/canada/british-columbia/cn-distribution-centre-north-vancouver-bc": [
+    49.3167,
+    -123.1095
+  ],
+  "/transload-facilities/canada/british-columbia/cn-distribution-centre-prince-george-bc": [
+    53.91568,
+    -122.724793
+  ],
+  "/transload-facilities/canada/british-columbia/euro-asia-transload-inc": [
+    49.152777,
+    -123.043165
+  ],
+  "/transload-facilities/canada/british-columbia/intermodex-logistics-ltd": [
+    49.152069,
+    -123.033801
+  ],
+  "/transload-facilities/canada/british-columbia/arrow-reload-sparwood": [
+    49.709193,
+    -114.831538
+  ],
+  "/transload-facilities/canada/british-columbia/cn-distribution-centre-surrey-bc": [
+    49.213329,
+    -122.848162
+  ],
+  "/transload-facilities/canada/british-columbia/torq-taylor-terminal": [
+    56.145156,
+    -120.653734
+  ],
+  "/transload-facilities/canada/british-columbia/cn-cargoflo-vancouver-bc": [
+    49.2688,
+    -123.0913
+  ],
+  "/transload-facilities/canada/british-columbia/cpkc-vancouver-wtc": [
+    49.248499,
+    -122.747115
+  ],
+  "/transload-facilities/california/asbury-transportation": [
+    35.38009,
+    -119.06282
+  ],
+  "/transload-facilities/california/bakersfield-qdc": [
+    35.386611,
+    -119.017063
+  ],
+  "/transload-facilities/california/calcot-ltd": [
+    35.386611,
+    -119.017063
+  ],
+  "/transload-facilities/california/delta-trading": [
+    35.18013,
+    -119.17858
+  ],
+  "/transload-facilities/california/h-lima": [
+    35.34836,
+    -118.91926
+  ],
+  "/transload-facilities/california/millux-choice-terminal": [
+    35.180442779116,
+    -119.116583439847
+  ],
+  "/transload-facilities/california/quality-grain": [
+    35.386611,
+    -119.017063
+  ],
+  "/transload-facilities/california/tubular-transport": [
+    35.35549,
+    -119.25215
+  ],
+  "/transload-facilities/california/tubular-transport-logistics-llc": [
+    35.35549,
+    -119.25215
+  ],
+  "/transload-facilities/california/united-states-cold-storage": [
+    35.31307,
+    -119.07621
+  ],
+  "/transload-facilities/california/santa-clara-warehouses-yandell-companies-363-industrial-way-benicia": [
+    38.07658,
+    -122.13347
+  ],
+  "/transload-facilities/california/states-logistics-buena-park-altura-boulevard-warehouse": [
+    33.872583815054,
+    -118.018096004174
+  ],
+  "/transload-facilities/california/states-logistics-buena-park-cate-drive-warehouse": [
+    33.876063978236,
+    -118.011095756932
+  ],
+  "/transload-facilities/california/states-logistics-buena-park-dolly-avenue-warehouse": [
+    33.879494352643,
+    -118.008878533994
+  ],
+  "/transload-facilities/california/imperial-valley-rail-terminal": [
+    33.166956,
+    -115.511402
+  ],
+  "/transload-facilities/california/mhx-llc-carson": [
+    33.819441777593,
+    -118.24632225849
+  ],
+  "/transload-facilities/california/pcc-logistics-watson-center-rd-facility": [
+    33.820296685386,
+    -118.251823704872
+  ],
+  "/transload-facilities/california/plastic-express": [
+    33.98925,
+    -118.15748
+  ],
+  "/transload-facilities/california/california-transit-services": [
+    34.05217,
+    -117.99391
+  ],
+  "/transload-facilities/california/plastic-express-city-of-industry-distribution-center": [
+    34.018794975007,
+    -117.968088556459
+  ],
+  "/transload-facilities/california/loup-railport-colton-ca": [
+    34.0494,
+    -117.32663
+  ],
+  "/transload-facilities/california/ventura-transfer-co": [
+    33.98288,
+    -118.15498
+  ],
+  "/transload-facilities/california/advanced-logistics-distribution-systems": [
+    38.65097,
+    -121.3955
+  ],
+  "/transload-facilities/california/patriot-rail-merced-ca": [
+    37.300724,
+    -120.461668
+  ],
+  "/transload-facilities/california/americold-logistics-llc": [
+    37.63778,
+    -120.96045
+  ],
+  "/transload-facilities/california/california-freight-modesto-warehouse": [
+    37.625004996021,
+    -120.922861273966
+  ],
+  "/rail-service-providers/california/greenbrier-rail-services": [
+    34.14114,
+    -117.294635
+  ],
+  "/transload-facilities/california/modesto-empire-traction-transload": [
+    37.630240412852,
+    -120.92984831074
+  ],
+  "/transload-facilities/california/sierra-pacific-distribution": [
+    37.62511,
+    -120.92572
+  ],
+  "/rail-service-providers/california/progress-rail-services": [
+    35.014995,
+    -118.190209
+  ],
+  "/transload-facilities/california/biagi-bros-napa-airpark-warehouse": [
+    38.21608358616,
+    -122.263039714797
+  ],
+  "/transload-facilities/california/plastic-express-national-city-yard": [
+    32.66381,
+    -117.11205
+  ],
+  "/transload-facilities/california/central-valley-ag-transport": [
+    37.765852618149,
+    -120.775081827794
+  ],
+  "/transload-facilities/california/a-g-transport-inc-a-g-warehouse-llc-cbp-type-3-bonded-warehouse": [
+    37.76605,
+    -122.21766
+  ],
+  "/transload-facilities/california/central-valley-ag-group-oakland-rail-container-transload": [
+    37.780595,
+    -122.216587
+  ],
+  "/transload-facilities/california/cool-port-oakland-lineage-dreisbach": [
+    37.806867,
+    -122.318424
+  ],
+  "/transload-facilities/california/dreisbach-enterprises": [
+    37.77969,
+    -122.23565
+  ],
+  "/transload-facilities/california/impact-transportation": [
+    37.81837,
+    -122.29878
+  ],
+  "/transload-facilities/california/pacific-transload-systems": [
+    37.80707,
+    -122.30681
+  ],
+  "/transload-facilities/california/pcc-logistics": [
+    37.80872,
+    -122.31062
+  ],
+  "/transload-facilities/california/tricor-refining": [
+    35.41743,
+    -119.01273
+  ],
+  "/transload-facilities/california/quantix-ontario-facility": [
+    34.059240160052,
+    -117.549893141474
+  ],
+  "/transload-facilities/california/states-logistics-ontario-francis-street-warehouse": [
+    34.040718809294,
+    -117.529862381976
+  ],
+  "/transload-facilities/california/diversified-minerals-rail-services": [
+    34.214142,
+    -119.174952
+  ],
+  "/transload-facilities/california/quantix-paramount-facility": [
+    33.887216258714,
+    -118.1637521776
+  ],
+  "/transload-facilities/california/smart-petaluma-transload-facility": [
+    38.283107210605,
+    -122.66633744425
+  ],
+  "/transload-facilities/california/plastic-express-pico-rivera-terminal": [
+    33.98857,
+    -118.088269
+  ],
+  "/transload-facilities/california/wsi-pomona-transload": [
+    34.096560364928,
+    -117.754997233902
+  ],
+  "/transload-facilities/california/port-of-hueneme-auto-ro-ro-terminal": [
+    34.146729431461,
+    -119.200805918573
+  ],
+  "/transload-facilities/california/mhx-llc-rancho-cucamonga": [
+    34.09798889178958,
+    -117.55775576356433
+  ],
+  "/rail-service-providers/california/pamco-machine-works": [
+    34.130306,
+    -117.566067
+  ],
+  "/transload-facilities/california/plastic-express-rancho-cucamonga-facility": [
+    34.09031369641,
+    -117.556598665947
+  ],
+  "/transload-facilities/california/weber-logistics-rancho-cucamonga": [
+    34.08331159254916,
+    -117.53786659694826
+  ],
+  "/transload-facilities/california/clean-harbors-san-jose-facility-rail-spur-facility": [
+    37.508004818105,
+    -122.208582414912
+  ],
+  "/transload-facilities/california/ivory-choice-terminal": [
+    36.57148,
+    -119.42177
+  ],
+  "/transload-facilities/california/dreisbach-enterprises-richmond": [
+    37.940039,
+    -122.36201
+  ],
+  "/transload-facilities/california/levin-richmond-terminal": [
+    37.921206240124,
+    -122.36578337784
+  ],
+  "/transload-facilities/california/harbor-pipe-steel-riverside-campus": [
+    34.002494748683,
+    -117.342992041885
+  ],
+  "/rail-service-providers/california/siemens-mobility-inc-rolling-stock": [
+    38.567694,
+    -121.468161
+  ],
+  "/transload-facilities/california/united-states-cold-storage-inc": [
+    38.50304,
+    -121.47172
+  ],
+  "/transload-facilities/california/plastic-express-san-bernardino": [
+    34.10417,
+    -117.33268
+  ],
+  "/transload-facilities/california/choice-terminal-bulk-transfer": [
+    32.55073,
+    -117.03636
+  ],
+  "/transload-facilities/california/continental-materials-polymers-logistics-solutions": [
+    32.877587350226,
+    -117.168805370749
+  ],
+  "/transload-facilities/california/harborside-refrigerated-services": [
+    32.70115298319609,
+    -117.15968803360772
+  ],
+  "/transload-facilities/california/innovative-cold-storage-enterprises": [
+    32.548737111564,
+    -116.982895932826
+  ],
+  "/transload-facilities/california/plastic-express-san-diego-yard-miramar": [
+    32.87799,
+    -117.16617
+  ],
+  "/transload-facilities/california/san-diego-imperial-valley-choice-terminal": [
+    32.55073,
+    -117.03636
+  ],
+  "/transload-facilities/california/tenth-avenue-marine-terminal": [
+    32.699043685092,
+    -117.156550534872
+  ],
+  "/transload-facilities/california/weber-distribution-warehouses": [
+    32.57172,
+    -117.06833
+  ],
+  "/transload-facilities/california/san-francisco-bay-railroad-pier-96-transload": [
+    37.775,
+    -122.4183
+  ],
+  "/transload-facilities/california/plastic-express-santa-fe-springs-valla-yard": [
+    33.946407,
+    -118.083801
+  ],
+  "/transload-facilities/california/santa-maria-valley-railroad-osburn-railyard": [
+    34.933412200194,
+    -120.463900407665
+  ],
+  "/transload-facilities/california/sierra-northern-railway-santa-paula-transload": [
+    34.357437849312,
+    -119.056988582845
+  ],
+  "/transload-facilities/california/van-g-logistics-selma-crossings": [
+    36.5227943548319,
+    -119.72276045036764
+  ],
+  "/rail-service-providers/california/central-california-railcar-repair-llc": [
+    37.976553,
+    -121.308598
+  ],
+  "/transload-facilities/california/arrow-reload-systems-vernon-reload": [
+    33.996418444735,
+    -118.223563212581
+  ],
+  "/transload-facilities/california/lineage-watsonville-cascade-way": [
+    36.903813,
+    -121.765828
+  ],
+  "/transload-facilities/california/advanced-logistics-distribution-systems-west-sacramento": [
+    38.568393783327,
+    -121.578490931687
+  ],
+  "/transload-facilities/california/sierra-northern-railway-port-of-sacramento-transload": [
+    38.569350455751,
+    -121.549508548093
+  ],
+  "/transload-facilities/california/avalon-team-track": [
+    33.769810772769,
+    -118.261202501334
+  ],
+  "/transload-facilities/california/e-street-cold-logistics-co": [
+    33.77625,
+    -118.25166
+  ],
+  "/transload-facilities/california/konoike-pacific-k-pac": [
+    33.793,
+    -118.24265
+  ],
+  "/transload-facilities/california/pasha-stevedoring-terminals": [
+    33.761615227537,
+    -118.263697976843
+  ],
+  "/transload-facilities/california/potential-industries-transloading-facility": [
+    33.785475,
+    -118.264451
+  ],
+  "/transload-facilities/california/san-pedro-forklift-rail-transload": [
+    33.804857818824,
+    -118.224098651771
+  ],
+  "/transload-facilities/california/ventura-transfer-wilmington-terminal": [
+    33.799704764409,
+    -118.2529428197
+  ],
+  "/transload-facilities/california/vopak-terminal-los-angeles": [
+    33.76452013679,
+    -118.258999601541
+  ],
+  "/transload-facilities/california/wwl-vehicle-services-americas-wilmington": [
+    33.766749880887,
+    -118.26035991054
+  ],
+  "/transload-facilities/california/inland-terminal": [
+    38.70947,
+    -121.76455
+  ],
+  "/transload-facilities/california/yreka-western-railroad-transload-facility": [
+    41.731323772963,
+    -122.638082324602
+  ],
+  "/transload-facilities/colorado/twin-eagle-terminals-logistics-eaton-terminal": [
+    40.524344819876,
+    -104.703532601334
+  ],
+  "/transload-facilities/colorado/twin-eagle-terminals-logistics-lasalle-terminal": [
+    40.37637,
+    -104.69219
+  ],
+  "/transload-facilities/colorado/genoa-co-transload-track": [
+    39.338328,
+    -103.460689
+  ],
+  "/transload-facilities/colorado/rmt-companies-golden": [
+    39.77981,
+    -105.17466
+  ],
+  "/transload-facilities/colorado/rocky-mountain-rail-and-storage-llc": [
+    39.311764,
+    -108.230405
+  ],
+  "/transload-facilities/colorado/lineage-greeley": [
+    40.389538,
+    -104.679365
+  ],
+  "/rail-service-providers/florida/star-railroad-llc": [
+    29.985312,
+    -81.680979
+  ],
+  "/transload-facilities/florida/bulkmatic-llc": [
+    30.35589,
+    -81.7279
+  ],
+  "/transload-facilities/florida/bwc-terminals-jacksonville": [
+    30.354943698101,
+    -81.6253208255
+  ],
+  "/transload-facilities/florida/enstructure-jacksonville-terminal": [
+    30.34955204041,
+    -81.625853758574
+  ],
+  "/transload-facilities/florida/florida-east-coast-transload": [
+    30.24137,
+    -81.59798
+  ],
+  "/transload-facilities/florida/ssa-marine-blount-island-breakbulk-terminal": [
+    30.389016909401,
+    -81.549350000697
+  ],
+  "/transload-facilities/florida/sunoco-lp-jacksonville-terminal": [
+    30.3163,
+    -81.4175
+  ],
+  "/transload-facilities/florida/transflo-florida-jacksonville-terminal": [
+    30.32701,
+    -81.71909
+  ],
+  "/rail-service-providers/florida/watco-mechanical-services": [
+    30.336864,
+    -81.661603
+  ],
+  "/rail-service-providers/florida/amtrak-national-railroad-passenger-corporation": [
+    25.775163,
+    -80.208615
+  ],
+  "/rail-service-providers/florida/mulberry-railcar": [
+    27.905447,
+    -81.988254
+  ],
+  "/transload-facilities/florida/pioneer-rail-transload-of-hawthorne": [
+    29.57441,
+    -82.038
+  ],
+  "/transload-facilities/florida/omni-transloading-hialeah": [
+    25.841686,
+    -80.261325
+  ],
+  "/rail-service-providers/florida/transco-rail-service-field-services-pace": [
+    30.616737,
+    -87.164733
+  ],
+  "/rail-service-providers/florida/csx-transportation": [
+    27.970086,
+    -82.479673
+  ],
+  "/rail-service-providers/florida/girard-equipment-inc": [
+    27.64722,
+    -80.393136
+  ],
+  "/rail-service-providers/florida/psc-group": [
+    30.331826,
+    -82.756072
+  ],
+  "/rail-service-providers/georgia/vls-environmental-solutions": [
+    31.713043,
+    -83.252214
+  ],
+  "/rail-service-providers/georgia/eagle-railcar-services-gordon-ga-llc": [
+    32.886187,
+    -83.333588
+  ],
+  "/rail-service-providers/georgia/greenbrier-rail-services": [
+    32.80899,
+    -83.69406
+  ],
+  "/rail-service-providers/georgia/progress-rail-services": [
+    31.384904,
+    -82.13543
+  ],
+  "/rail-service-providers/georgia/aitx-railcar-services-llc": [
+    32.936618,
+    -82.812071
+  ],
+  "/rail-service-providers/georgia/union-tank-car-company": [
+    30.850126,
+    -83.278833
+  ],
+  "/transload-facilities/illinois/ponderosa-solutions": [
+    38.080819,
+    -88.166987
+  ],
+  "/transload-facilities/illinois/odyssey-railcar-carterville-il": [
+    37.74575,
+    -89.04459
+  ],
+  "/transload-facilities/illinois/canal-terminal-company": [
+    41.461575739592,
+    -88.176590124491
+  ],
+  "/transload-facilities/illinois/g-d-trucking-hoffman-transportation-channahon": [
+    41.408109886555,
+    -88.193952226913
+  ],
+  "/transload-facilities/illinois/imtt-joliet-terminal": [
+    41.410276262773,
+    -88.204257417223
+  ],
+  "/transload-facilities/illinois/omega-partners-joliet-terminal": [
+    41.3947113285082,
+    -88.21570248768491
+  ],
+  "/transload-facilities/illinois/ashland-cold-storage": [
+    41.81594,
+    -87.66406
+  ],
+  "/transload-facilities/illinois/asphalt-operating-services-of-chicago": [
+    41.702712876803,
+    -87.556999776254
+  ],
+  "/transload-facilities/illinois/chicago-marine-terminal": [
+    41.66675547414,
+    -87.552263032709
+  ],
+  "/transload-facilities/illinois/chicago-rail-link-llc-omnitrax-multi-commodity-transload-terminal": [
+    41.68312,
+    -87.55851
+  ],
+  "/transload-facilities/illinois/foodliner-inc": [
+    41.68198,
+    -87.61122
+  ],
+  "/rail-service-providers/illinois/kulma-inc": [
+    41.928186,
+    -88.747585
+  ],
+  "/rail-service-providers/illinois/miner-enterprises-inc": [
+    41.882105,
+    -88.329463
+  ],
+  "/rail-service-providers/illinois/chicago-blower-corporation": [
+    41.918877,
+    -88.078095
+  ],
+  "/rail-service-providers/illinois/a-k-railroad-materials-inc": [
+    38.729283,
+    -90.125472
+  ],
+  "/rail-service-providers/illinois/amsted-rail-company-inc": [
+    38.729283,
+    -90.125472
+  ],
+  "/rail-service-providers/illinois/progress-rail-services": [
+    38.572053,
+    -90.155317
+  ],
+  "/rail-service-providers/illinois/national-maintenance-repair-inc": [
+    38.813086,
+    -90.092073
+  ],
+  "/rail-service-providers/illinois/a-stucki-company-jerseyville-il": [
+    39.117243,
+    -90.326718
+  ],
+  "/rail-service-providers/illinois/excel-railcar-services-inc": [
+    40.09794,
+    -89.086137
+  ],
+  "/rail-service-providers/illinois/salco-products-inc": [
+    41.667328,
+    -87.984411
+  ],
+  "/rail-service-providers/illinois/quality-rail-service-inc": [
+    38.686272,
+    -90.101796
+  ],
+  "/rail-service-providers/illinois/omni-products-inc": [
+    42.336204,
+    -88.291651
+  ],
+  "/rail-service-providers/illinois/motive-power-resources-inc": [
+    41.447612,
+    -88.284155
+  ],
+  "/rail-service-providers/illinois/transco-rail-service-field-services-morris": [
+    41.380229,
+    -88.424332
+  ],
+  "/rail-service-providers/illinois/transco-rail-service-field-services-morris-2": [
+    41.380229,
+    -88.424332
+  ],
+  "/rail-service-providers/illinois/illinois-auto-electric-company": [
+    41.749173,
+    -88.162019
+  ],
+  "/rail-service-providers/illinois/wheelworx-llc": [
+    40.568757,
+    -89.625115
+  ],
+  "/rail-service-providers/indiana/progress-rail-services": [
+    41.64813,
+    -87.452885
+  ],
+  "/rail-service-providers/indiana/diesel-electrical-equipment": [
+    41.527645,
+    -87.423887
+  ],
+  "/rail-service-providers/indiana/amsted-rail-company-inc": [
+    41.618736,
+    -87.494949
+  ],
+  "/rail-service-providers/indiana/electric-motor-services": [
+    41.618736,
+    -87.494949
+  ],
+  "/rail-service-providers/indiana/hammond-machine-works-inc": [
+    41.618736,
+    -87.494949
+  ],
+  "/rail-service-providers/indiana/psc-group": [
+    41.291003,
+    -86.621247
+  ],
+  "/rail-service-providers/indiana/reagent-chemical-research-llc": [
+    41.291003,
+    -86.621247
+  ],
+  "/rail-service-providers/indiana/the-new-york-blower-company": [
+    41.606072,
+    -86.713679
+  ],
+  "/rail-service-providers/indiana/transco-rail-services-us-inc-logansport-in": [
+    40.748067,
+    -86.354722
+  ],
+  "/rail-service-providers/indiana/progress-rail-manufacturing-corporation": [
+    40.198826,
+    -85.395059
+  ],
+  "/rail-service-providers/indiana/progress-rail-locomotive": [
+    40.758651,
+    -86.070561
+  ],
+  "/rail-service-providers/indiana/engine-air-inc": [
+    38.946847,
+    -85.88918
+  ],
+  "/rail-service-providers/kansas/union-tank-car-company": [
+    37.821624,
+    -96.862203
+  ],
+  "/rail-service-providers/kansas/eagle-railcar-services": [
+    39.02722,
+    -96.852271
+  ],
+  "/rail-service-providers/kansas/a-k-railroad-materials-inc": [
+    39.122539,
+    -94.741781
+  ],
+  "/rail-service-providers/kansas/aitx-railcar-services-llc": [
+    39.122539,
+    -94.741781
+  ],
+  "/rail-service-providers/kansas/amsted-rail-company-inc": [
+    39.122539,
+    -94.741781
+  ],
+  "/rail-service-providers/kansas/greenbrier-rail-services": [
+    39.122539,
+    -94.741781
+  ],
+  "/rail-service-providers/kansas/kansas-city-railcar-service-inc": [
+    39.122539,
+    -94.741781
+  ],
+  "/rail-service-providers/kansas/wabtec-components-llc-dba-aero-transportation-products": [
+    38.369881,
+    -97.664518
+  ],
+  "/rail-service-providers/kansas/sicut-north-america-inc": [
+    37.424177,
+    -95.684586
+  ],
+  "/rail-service-providers/kansas/exxonmobil-refining-supply-company-olathe-grease-plant": [
+    38.882031,
+    -94.820054
+  ],
+  "/rail-service-providers/kansas/tm-track-machines-llc": [
+    37.334013,
+    -95.264998
+  ],
+  "/rail-service-providers/kansas/occidental-chemical-corporation": [
+    37.690638,
+    -97.345836
+  ],
+  "/transload-facilities/kentucky/watco-holliwood-transload-terminal": [
+    37.0449,
+    -88.4178
+  ],
+  "/transload-facilities/kentucky/bulkmatic-hopkinsville": [
+    36.79448,
+    -87.38273
+  ],
+  "/transload-facilities/kentucky/r-j-corman-lexington-yard-central-kentucky-lines-rjcc": [
+    38.05614,
+    -84.50945
+  ],
+  "/transload-facilities/kentucky/ee-jay-motor-transports-inc": [
+    38.2435,
+    -85.7639
+  ],
+  "/transload-facilities/kentucky/louisville-ns-tbt": [
+    38.26885,
+    -85.80578
+  ],
+  "/transload-facilities/kentucky/louisville-seventh-3pl": [
+    38.209414432948,
+    -85.787296988861
+  ],
+  "/transload-facilities/kentucky/port-of-louisville-bulk-commodity-terminal": [
+    38.164099705127,
+    -85.897021044268
+  ],
+  "/transload-facilities/kentucky/transflo-kentucky-louisville-terminal": [
+    38.13282,
+    -85.73797
+  ],
+  "/transload-facilities/kentucky/watco-louisville-river-road-marine-terminal": [
+    38.276309076825,
+    -85.706638277372
+  ],
+  "/transload-facilities/kentucky/maysville-rail-port": [
+    38.635852379085,
+    -83.717391588633
+  ],
+  "/transload-facilities/kentucky/castlen-steel-transloading-facility": [
+    37.751255,
+    -87.155394
+  ],
+  "/transload-facilities/kentucky/owensboro-riverport": [
+    37.800341308435,
+    -87.151755933182
+  ],
+  "/transload-facilities/kentucky/wagner-warehouse": [
+    37.063377,
+    -88.663204
+  ],
+  "/transload-facilities/louisiana/dci": [
+    29.946611,
+    -89.961137
+  ],
+  "/transload-facilities/louisiana/convent-marine-terminal": [
+    30.055251,
+    -90.864988
+  ],
+  "/transload-facilities/louisiana/crowley-rail-terminal": [
+    30.214753,
+    -92.377709
+  ],
+  "/transload-facilities/louisiana/port-of-west-st-mary": [
+    29.77628,
+    -91.75734
+  ],
+  "/transload-facilities/louisiana/imtt-geismar-terminal": [
+    30.18206801859,
+    -91.007473778475
+  ],
+  "/transload-facilities/louisiana/kinder-morgan-geismar-logistics-terminal": [
+    30.203877554612,
+    -91.022788051885
+  ],
+  "/transload-facilities/louisiana/kinder-morgan-geismar-methanol-terminal": [
+    30.208363900049,
+    -91.018268382048
+  ],
+  "/transload-facilities/louisiana/kinder-morgan-geismar-river-terminal": [
+    30.236265,
+    -90.975824
+  ],
+  "/transload-facilities/louisiana/patriot-rail-gibsland-la": [
+    32.529874,
+    -93.070558
+  ],
+  "/rail-service-providers/louisiana/aitx-railcar-services-llc": [
+    30.212739,
+    -90.922402
+  ],
+  "/rail-service-providers/louisiana/psc-group": [
+    30.212739,
+    -90.922402
+  ],
+  "/rail-service-providers/louisiana/occidental-chemical-corporation-hahnville": [
+    29.961289,
+    -90.423964
+  ],
+  "/transload-facilities/louisiana/vopak-viia-st-charles": [
+    30.000094,
+    -90.488581
+  ],
+  "/transload-facilities/louisiana/bwc-terminals-gretna-terminal": [
+    29.872535,
+    -90.067259
+  ],
+  "/transload-facilities/louisiana/bwc-terminals-harvey-terminal": [
+    29.910648594024,
+    -90.072969903911
+  ],
+  "/transload-facilities/louisiana/kinder-morgan-harvey-terminal": [
+    29.910374722509,
+    -90.086549199512
+  ],
+  "/transload-facilities/louisiana/louisiana-north-west-railroad-haynesville-transload-site": [
+    32.927807,
+    -93.069137
+  ],
+  "/rail-service-providers/louisiana/bayou-railcar-services-inc": [
+    30.50404,
+    -90.67051
+  ],
+  "/rail-service-providers/louisiana/eastlake-terminal-llc": [
+    30.19902,
+    -93.210835
+  ],
+  "/rail-service-providers/louisiana/hayes-manufacturing-company-inc": [
+    31.342926,
+    -92.40893
+  ],
+  "/rail-service-providers/louisiana/psc-group-plaquemine": [
+    30.283156,
+    -91.243812
+  ],
+  "/rail-service-providers/louisiana/transco-rail-service-field-services-plaquemine": [
+    30.283156,
+    -91.243812
+  ],
+  "/rail-service-providers/louisiana/specialized-professional-services-inc": [
+    30.072962,
+    -90.555022
+  ],
+  "/transload-facilities/canada/manitoba/western-asphalt-products": [
+    49.824884,
+    -99.861732
+  ],
+  "/rail-service-providers/manitoba/central-coupler-reclaim-inc": [
+    49.8844,
+    -97.14704
+  ],
+  "/rail-service-providers/manitoba/central-manitoba-railway-inc": [
+    49.8844,
+    -97.14704
+  ],
+  "/rail-service-providers/manitoba/red-river-air-brake-inc": [
+    49.8844,
+    -97.14704
+  ],
+  "/rail-service-providers/manitoba/wajax-limited": [
+    49.8844,
+    -97.14704
+  ],
+  "/transload-facilities/michigan/cn-detroit-lumber-distribution-center": [
+    42.4415,
+    -83.00904
+  ],
+  "/transload-facilities/michigan/cn-distribution-center-detroit-nolan-mi": [
+    42.4415,
+    -83.00904
+  ],
+  "/transload-facilities/michigan/nicholson-terminal-dock-detroit-terminal": [
+    42.310001111702,
+    -83.084116614598
+  ],
+  "/transload-facilities/michigan/pvs-transportation": [
+    42.395989055384,
+    -82.993963386883
+  ],
+  "/transload-facilities/michigan/transflo-michigan-detroit-terminal": [
+    42.32167,
+    -83.0663
+  ],
+  "/transload-facilities/michigan/us-transloading-services-llc": [
+    42.44445,
+    -83.03925
+  ],
+  "/transload-facilities/michigan/nicholson-terminal-dock-ecorse-terminal": [
+    42.251881,
+    -83.148943
+  ],
+  "/transload-facilities/michigan/cn-cargoflo-flat-rock-mi": [
+    42.10915,
+    -83.26536
+  ],
+  "/transload-facilities/michigan/michigan-timber-truss-rail-reload": [
+    43.018619539054,
+    -83.642476592241
+  ],
+  "/transload-facilities/michigan/lake-state-railway-gaylord-transload": [
+    45.003642166052,
+    -84.715922622053
+  ],
+  "/rail-service-providers/michigan/robert-bosch-fuel-systems-llc": [
+    42.88482,
+    -85.59254
+  ],
+  "/rail-service-providers/michigan/transco-rail-service-field-services-midland": [
+    43.624796,
+    -84.231984
+  ],
+  "/rail-service-providers/michigan/general-bearing-corporation": [
+    42.588539,
+    -83.601648
+  ],
+  "/rail-service-providers/michigan/blue-diamond-steel-casting-llc": [
+    43.829432,
+    -83.270227
+  ],
+  "/rail-service-providers/michigan/owsa-rail-car-inc": [
+    42.82653,
+    -82.492433
+  ],
+  "/rail-service-providers/michigan/ttx-company-draco-division": [
+    42.69303,
+    -83.41181
+  ],
+  "/transload-facilities/missouri/governor-michael-l-parson-port-terminal": [
+    39.111027186732,
+    -94.606222486756
+  ],
+  "/transload-facilities/missouri/kansas-city-west-bottoms-railroad-llc": [
+    39.10218,
+    -94.60525
+  ],
+  "/transload-facilities/missouri/mbr-transportation-llc": [
+    39.163189,
+    -94.569882
+  ],
+  "/transload-facilities/missouri/metro-park-warehouse": [
+    39.14024,
+    -94.50411
+  ],
+  "/rail-service-providers/missouri/mid-america-car-inc-locomotive": [
+    39.125155,
+    -94.550313
+  ],
+  "/transload-facilities/missouri/midwest-reload": [
+    39.08905,
+    -94.60187
+  ],
+  "/transload-facilities/missouri/mode-3-logistics-llc": [
+    39.136377062138,
+    -94.556512417383
+  ],
+  "/transload-facilities/missouri/murphy-logistics-company": [
+    39.14232,
+    -94.55084
+  ],
+  "/transload-facilities/missouri/mwt-bulk-services-llc": [
+    39.108947298376,
+    -94.604161048863
+  ],
+  "/transload-facilities/missouri/norag-llc": [
+    39.15155,
+    -94.52306
+  ],
+  "/transload-facilities/missouri/paris-brothers-inc": [
+    39.1572,
+    -94.47843
+  ],
+  "/rail-service-providers/missouri/progress-rail-services": [
+    39.125155,
+    -94.550313
+  ],
+  "/transload-facilities/missouri/rail-modal-group-kansas-city-grain-terminal": [
+    39.151549263824,
+    -94.52305903093
+  ],
+  "/rail-service-providers/missouri/wabtec-global-services": [
+    39.125155,
+    -94.550313
+  ],
+  "/rail-service-providers/missouri/wabtec-transportation-systems-llc": [
+    39.125155,
+    -94.550313
+  ],
+  "/rail-service-providers/missouri/greenbrier-rail-services": [
+    36.240223,
+    -90.047221
+  ],
+  "/rail-service-providers/missouri/aitx-railcar-services-llc-n-kansas-city-mo": [
+    39.139558,
+    -94.56475
+  ],
+  "/transload-facilities/missouri/omni-bulk-services-kansas-city": [
+    39.110358,
+    -94.505121
+  ],
+  "/transload-facilities/missouri/transport360-port-of-st-joseph": [
+    39.768755,
+    -94.838488
+  ],
+  "/rail-service-providers/missouri/certainteed-llc": [
+    37.150372,
+    -90.695747
+  ],
+  "/rail-service-providers/missouri/new-york-air-brake-llc": [
+    39.172175,
+    -94.632499
+  ],
+  "/transload-facilities/missouri/dfi-inc": [
+    39.11195,
+    -94.50362
+  ],
+  "/transload-facilities/missouri/midwest-warehousing": [
+    39.73392,
+    -94.85775
+  ],
+  "/transload-facilities/missouri/affton-terminal-services": [
+    38.718748993177,
+    -90.22273313598
+  ],
+  "/transload-facilities/missouri/lineage-logistics": [
+    38.68809,
+    -90.26307
+  ],
+  "/transload-facilities/missouri/scf-lewis-and-clark-terminals-mrt": [
+    38.65156,
+    -90.18528
+  ],
+  "/transload-facilities/missouri/consolidated-grain-barge": [
+    37.20771,
+    -89.518081
+  ],
+  "/transload-facilities/missouri/semo-port": [
+    37.24592,
+    -89.49191
+  ],
+  "/transload-facilities/missouri/bulkmatic-saint-joseph": [
+    39.768755,
+    -94.838488
+  ],
+  "/transload-facilities/missouri/ee-jay-motor-transports-inc": [
+    38.642574,
+    -90.324189
+  ],
+  "/transload-facilities/missouri/harcros-chemicals-st-louis": [
+    38.685325932385,
+    -90.251115836497
+  ],
+  "/transload-facilities/missouri/ingram-tyler-street-terminal": [
+    38.641570422567,
+    -90.18134955623
+  ],
+  "/transload-facilities/missouri/missouri-eastern-railroad-llc-jaguar-transport": [
+    38.685,
+    -90.39449
+  ],
+  "/transload-facilities/canada/new-brunswick/crosby-liquid-bulk-terminal-logistics": [
+    45.254468,
+    -66.066225
+  ],
+  "/rail-service-providers/north-carolina/transco-rail-service-field-services": [
+    35.302854,
+    -76.789325
+  ],
+  "/rail-service-providers/north-carolina/frit-car-inc": [
+    35.127835,
+    -77.012553
+  ],
+  "/rail-service-providers/north-carolina/herose-americas-inc": [
+    35.209045,
+    -80.83099
+  ],
+  "/rail-service-providers/north-carolina/engineered-controls-international-llc": [
+    36.102266,
+    -79.508787
+  ],
+  "/rail-service-providers/north-carolina/cape-fear-railcar-services": [
+    35.082766,
+    -78.973515
+  ],
+  "/rail-service-providers/north-carolina/dixie-rail-car-services-llc": [
+    34.889203,
+    -79.710612
+  ],
+  "/rail-service-providers/north-carolina/omni-products-inc": [
+    35.475738,
+    -81.239192
+  ],
+  "/rail-service-providers/north-carolina/railroad-friction-products-corp": [
+    34.7365,
+    -79.352731
+  ],
+  "/rail-service-providers/north-carolina/new-york-air-brake-llc": [
+    35.666161,
+    -80.492629
+  ],
+  "/rail-service-providers/north-carolina/ingersoll-rand": [
+    35.195039,
+    -79.402053
+  ],
+  "/transload-facilities/new-jersey/jerich-usa-dayton-terminal": [
+    40.38249,
+    -74.511102
+  ],
+  "/transload-facilities/new-jersey/jan-global-transportation-solutions": [
+    40.88215,
+    -74.54143
+  ],
+  "/transload-facilities/new-jersey/katoen-natie-northeast": [
+    40.53453,
+    -74.40258
+  ],
+  "/transload-facilities/new-jersey/major-warehouse": [
+    40.517079,
+    -74.397286
+  ],
+  "/transload-facilities/new-jersey/plastic-express-raritan-center-distribution-center": [
+    40.5147,
+    -74.34511
+  ],
+  "/transload-facilities/new-jersey/quality-warehouse-distribution-co-inc": [
+    40.51552,
+    -74.33966
+  ],
+  "/transload-facilities/new-jersey/sea-jet-warehousing-distribution": [
+    40.52786,
+    -74.40807
+  ],
+  "/transload-facilities/new-jersey/construction-marine-equipment-co-marine-rail-terminal": [
+    40.64342275579,
+    -74.192139307483
+  ],
+  "/transload-facilities/new-jersey/elizabeth-ns-tbt": [
+    40.66332,
+    -74.17976
+  ],
+  "/transload-facilities/new-jersey/ny-terminals": [
+    40.65808,
+    -74.21085
+  ],
+  "/transload-facilities/new-jersey/transflo-new-jersey-elizabeth-terminal": [
+    40.66174,
+    -74.18735
+  ],
+  "/transload-facilities/canada/nova-scotia/port-hawkesburry-paper": [
+    45.599289,
+    -61.356671
+  ],
+  "/rail-service-providers/new-york/long-island-rail-road": [
+    40.662712,
+    -73.938677
+  ],
+  "/rail-service-providers/new-york/transitair-inc": [
+    42.333044,
+    -77.663215
+  ],
+  "/rail-service-providers/new-york/psc-group": [
+    43.092841,
+    -79.014743
+  ],
+  "/rail-service-providers/new-york/amtrak-national-railroad-passenger-corporation-rensselaer": [
+    42.64574,
+    -73.732513
+  ],
+  "/rail-service-providers/new-york/new-york-air-brake-llc": [
+    43.973292,
+    -75.910039
+  ],
+  "/rail-service-providers/new-york/ebenezer-railcar-services-inc": [
+    42.837777,
+    -78.751233
+  ],
+  "/rail-service-providers/new-york/sherwood-electromotion-inc": [
+    42.837777,
+    -78.751233
+  ],
+  "/rail-service-providers/new-york/higher-power-industries-inc": [
+    40.945862,
+    -73.867446
+  ],
+  "/transload-facilities/ohio/r-j-corman-celina-yard-celina-oh": [
+    40.55529,
+    -84.49101
+  ],
+  "/transload-facilities/ohio/benchmark-river-and-rail-terminals": [
+    39.0828,
+    -84.63675
+  ],
+  "/transload-facilities/ohio/choice-terminal-cincinnati-ohio": [
+    39.091293,
+    -84.277383
+  ],
+  "/transload-facilities/ohio/cig-logistics": [
+    39.091293,
+    -84.277383
+  ],
+  "/transload-facilities/ohio/cincinnati-barge-rail-terminal": [
+    39.11689,
+    -84.48405
+  ],
+  "/transload-facilities/ohio/cincinnati-bulk-terminals": [
+    39.09875,
+    -84.53575
+  ],
+  "/transload-facilities/ohio/heniff-food-grade": [
+    39.13812,
+    -84.39659
+  ],
+  "/transload-facilities/ohio/queen-city-terminals": [
+    39.11038,
+    -84.43802
+  ],
+  "/transload-facilities/ohio/transflo-ohio-cincinnati-terminal": [
+    39.091293,
+    -84.277383
+  ],
+  "/transload-facilities/ohio/vogt-warehouse-west-8th-street": [
+    39.104538238292,
+    -84.542914710815
+  ],
+  "/transload-facilities/ohio/vogt-warehouse-specialty-logistics-east-sharon-road": [
+    39.269435024426,
+    -84.432897234277
+  ],
+  "/transload-facilities/ohio/watco-cincinnati-marine-terminal": [
+    39.093554443258,
+    -84.651069671219
+  ],
+  "/transload-facilities/ohio/clare-ns-tbt": [
+    39.13812,
+    -84.39659
+  ],
+  "/transload-facilities/ohio/norfolk-southern-tbt": [
+    39.13812,
+    -84.39659
+  ],
+  "/transload-facilities/ohio/amware-distribution-warehouse": [
+    41.39508,
+    -81.83487
+  ],
+  "/transload-facilities/ohio/cleveland-bulk-terminal": [
+    41.496508464683,
+    -81.716665058905
+  ],
+  "/rail-service-providers/ohio/amsted-rail-company-inc": [
+    39.857337,
+    -82.891442
+  ],
+  "/rail-service-providers/ohio/knappco-civacon-knappco-llc": [
+    39.394328,
+    -84.565522
+  ],
+  "/rail-service-providers/ohio/simpson-and-sons-inc": [
+    39.25658,
+    -84.786202
+  ],
+  "/rail-service-providers/ohio/transco-rail-service-field-services-jewett": [
+    40.36806,
+    -81.003002
+  ],
+  "/rail-service-providers/ohio/union-tank-car-company-marion-plant-121": [
+    40.596746,
+    -83.123185
+  ],
+  "/transload-facilities/canada/ontario/cpkc-agincourt-transcare": [
+    43.794248,
+    -79.260798
+  ],
+  "/transload-facilities/canada/ontario/cn-distribution-center-atikokan-on": [
+    48.753855,
+    -91.634989
+  ],
+  "/transload-facilities/canada/ontario/cn-partner-facility": [
+    44.5922,
+    -75.6936
+  ],
+  "/transload-facilities/canada/ontario/wills-transfer-ltd": [
+    44.609751,
+    -75.69372
+  ],
+  "/transload-facilities/canada/ontario/cn-cargoflo-toronto-on": [
+    43.8263,
+    -79.5059
+  ],
+  "/transload-facilities/canada/ontario/cn-forest-products-distribution-centre-toronto-concord-on": [
+    43.804243,
+    -79.519501
+  ],
+  "/transload-facilities/canada/ontario/cn-warehouse-toronto-on": [
+    43.792992,
+    -79.512495
+  ],
+  "/transload-facilities/canada/ontario/euro-asia-transload-inc-concord": [
+    43.80896,
+    -79.518691
+  ],
+  "/transload-facilities/canada/ontario/goderich-elevators-limited": [
+    43.744127,
+    -81.723647
+  ],
+  "/transload-facilities/canada/ontario/polymer-distribution-inc": [
+    43.550414,
+    -80.22149
+  ],
+  "/transload-facilities/canada/ontario/transx-aberfoyle": [
+    43.460278,
+    -80.135278
+  ],
+  "/transload-facilities/canada/ontario/traxxside-logistics-inc": [
+    43.547998,
+    -80.284348
+  ],
+  "/transload-facilities/canada/ontario/cn-cargoflo-hamilton-on": [
+    43.2675,
+    -79.8752
+  ],
+  "/transload-facilities/canada/ontario/cn-metals-distribution-centre-hamilton-on": [
+    43.2484,
+    -79.787
+  ],
+  "/transload-facilities/canada/ontario/cpkc-hamilton-transcare": [
+    43.253092,
+    -79.904078
+  ],
+  "/transload-facilities/canada/ontario/toronto-tank-lines-port-of-hamilton": [
+    43.277337,
+    -79.786802
+  ],
+  "/transload-facilities/canada/ontario/cpkc-ingersoll-arrow": [
+    43.021244,
+    -80.90388
+  ],
+  "/transload-facilities/canada/ontario/canadian-rail-equipment-works-and-services-inc-crews": [
+    44.72397,
+    -75.497579
+  ],
+  "/transload-facilities/canada/ontario/hcl-logistics": [
+    43.016723,
+    -81.171879
+  ],
+  "/transload-facilities/canada/ontario/cpkc-milton-cando": [
+    43.565442,
+    -79.8109
+  ],
+  "/transload-facilities/canada/ontario/katoen-natie-canada": [
+    43.611162,
+    -79.737176
+  ],
+  "/transload-facilities/canada/ontario/transx-toronto": [
+    43.675547,
+    -79.685127
+  ],
+  "/transload-facilities/canada/ontario/feltz-grains-inc": [
+    43.462771,
+    -81.198715
+  ],
+  "/transload-facilities/canada/ontario/stranex-terminals-agromart": [
+    44.939906,
+    -75.613923
+  ],
+  "/transload-facilities/canada/ontario/sylvite-agri-services": [
+    42.989413,
+    -80.94891
+  ],
+  "/transload-facilities/canada/ontario/vip-rail-sarnia": [
+    42.945731,
+    -82.412602
+  ],
+  "/transload-facilities/canada/ontario/sault-multimodal-terminal-inc": [
+    46.522156,
+    -84.353511
+  ],
+  "/transload-facilities/canada/ontario/d-l-smith-packaging-ltd": [
+    43.552266,
+    -81.401461
+  ],
+  "/transload-facilities/canada/ontario/seaforth-elevator-expediting": [
+    43.549122,
+    -81.395579
+  ],
+  "/transload-facilities/canada/ontario/wills-transfer-smiths-falls-tfr": [
+    44.889223,
+    -76.033325
+  ],
+  "/transload-facilities/canada/ontario/messenger-freight-systems": [
+    42.801728,
+    -81.151468
+  ],
+  "/transload-facilities/canada/ontario/central-ontario-transfer-facility": [
+    43.364552,
+    -80.975516
+  ],
+  "/transload-facilities/canada/ontario/cpkc-streetsville-transcare": [
+    43.590502,
+    -79.726881
+  ],
+  "/transload-facilities/canada/ontario/milman-industries-consolidated-logistics": [
+    46.530001,
+    -80.946635
+  ],
+  "/transload-facilities/canada/ontario/niagara-port-services": [
+    43.110422,
+    -79.193968
+  ],
+  "/transload-facilities/canada/ontario/cpkc-thunder-bay-tbtl": [
+    48.386072,
+    -89.223939
+  ],
+  "/transload-facilities/canada/ontario/future-transfer-company-inc": [
+    42.847227,
+    -80.717793
+  ],
+  "/transload-facilities/canada/ontario/future-transfer-company-inc-tillson-ave": [
+    42.875557,
+    -80.726276
+  ],
+  "/transload-facilities/canada/ontario/cn-metals-distribution-centre-toronto-on": [
+    43.8051,
+    -79.5197
+  ],
+  "/transload-facilities/canada/ontario/cpkc-vermilion-bay-arrow": [
+    49.852893,
+    -93.364098
+  ],
+  "/transload-facilities/canada/ontario/henry-warehousing-rail-inc": [
+    43.758748,
+    -79.548546
+  ],
+  "/transload-facilities/canada/ontario/morterm-limited": [
+    42.268054,
+    -83.097196
+  ],
+  "/transload-facilities/canada/ontario/windsor-transload-inc": [
+    42.314771,
+    -82.953886
+  ],
+  "/transload-facilities/canada/ontario/seaboard-transport": [
+    43.131828,
+    -80.720105
+  ],
+  "/transload-facilities/pennsylvania/pennsylvania-southern-railway-bulk-products-transload": [
+    39.931318,
+    -77.657928
+  ],
+  "/transload-facilities/pennsylvania/g-w-s-i-inc-chester-pa": [
+    39.849817,
+    -75.374687
+  ],
+  "/rail-service-providers/pennsylvania/transco-rail-service-field-services": [
+    39.845558,
+    -75.371882
+  ],
+  "/transload-facilities/pennsylvania/ransom-transload": [
+    41.487795,
+    -75.705713
+  ],
+  "/transload-facilities/pennsylvania/claysburg-transload-facility": [
+    40.329243,
+    -78.479658
+  ],
+  "/transload-facilities/pennsylvania/r-j-corman-clearfield-industrial-park-clearfield-pa": [
+    41.02103,
+    -78.443488
+  ],
+  "/transload-facilities/pennsylvania/shamokin-valley-transload-facility": [
+    40.782357895035,
+    -76.521395332518
+  ],
+  "/transload-facilities/pennsylvania/columbia-reading-railway-company": [
+    40.02778,
+    -76.49762
+  ],
+  "/rail-service-providers/pennsylvania/donohue-railroad-equipment-inc": [
+    40.810298,
+    -80.423389
+  ],
+  "/rail-service-providers/pennsylvania/stella-jones-corporation": [
+    41.122269,
+    -78.756154
+  ],
+  "/rail-service-providers/pennsylvania/eagle-railcar-services-dubois-pa-llc": [
+    41.122269,
+    -78.756154
+  ],
+  "/rail-service-providers/pennsylvania/wabtec-transportation-systems-llc-erie": [
+    42.116594,
+    -80.073503
+  ],
+  "/rail-service-providers/pennsylvania/powerrail": [
+    41.333177,
+    -75.82115
+  ],
+  "/rail-service-providers/pennsylvania/a-stucki-company": [
+    41.211094,
+    -80.497338
+  ],
+  "/rail-service-providers/pennsylvania/wabtec-components-llc-dba-wabtec-rubber-products": [
+    40.311155,
+    -79.544431
+  ],
+  "/rail-service-providers/pennsylvania/wabtec-transportation-systems-llc-grove-city-1": [
+    41.157116,
+    -80.088596
+  ],
+  "/rail-service-providers/pennsylvania/wabtec-transportation-systems-llc-grove-city-2": [
+    41.157116,
+    -80.088596
+  ],
+  "/transload-facilities/canada/quebec/trackvale-international": [
+    45.648251,
+    -72.552322
+  ],
+  "/transload-facilities/canada/quebec/sopor": [
+    49.233532,
+    -68.134355
+  ],
+  "/transload-facilities/canada/quebec/qsl-becancour": [
+    46.398796,
+    -72.380109
+  ],
+  "/transload-facilities/canada/quebec/eurobloq-inc": [
+    45.634001,
+    -73.872537
+  ],
+  "/transload-facilities/canada/quebec/john-grant-haulage-ltd": [
+    45.633904,
+    -73.865142
+  ],
+  "/transload-facilities/canada/quebec/adl-transit-inc": [
+    45.109647,
+    -71.806287
+  ],
+  "/transload-facilities/canada/quebec/distribution-compton": [
+    45.242032,
+    -71.855459
+  ],
+  "/rail-service-providers/quebec/stella-jones-corporation": [
+    45.36678,
+    -73.54917
+  ],
+  "/transload-facilities/canada/quebec/gestion-guibault": [
+    46.023829,
+    -73.425445
+  ],
+  "/transload-facilities/canada/quebec/contrans": [
+    45.401736,
+    -73.496304
+  ],
+  "/transload-facilities/canada/quebec/logi-bel": [
+    45.583755,
+    -70.867005
+  ],
+  "/rail-service-providers/quebec/cad-railway-industries": [
+    45.43177,
+    -73.66899
+  ],
+  "/transload-facilities/canada/quebec/cpkc-lachine-transcare": [
+    45.451431,
+    -73.674629
+  ],
+  "/rail-service-providers/quebec/wabtec-global-services-montreal": [
+    45.43177,
+    -73.66899
+  ],
+  "/transload-facilities/canada/quebec/arrimage-ideal-inc": [
+    45.574227,
+    -73.472017
+  ],
+  "/transload-facilities/canada/quebec/cogema-rail-barge": [
+    50.165108,
+    -66.469395
+  ],
+  "/transload-facilities/canada/quebec/ray-mont-logistics-montreal": [
+    45.483666,
+    -73.562841
+  ],
+  "/transload-facilities/canada/quebec/xtl-transport": [
+    45.637655,
+    -73.565467
+  ],
+  "/rail-service-providers/quebec/rail-gd-inc": [
+    48.16059,
+    -65.85823
+  ],
+  "/transload-facilities/canada/quebec/services-nolitrex-inc-jonquiere": [
+    48.410327,
+    -71.223987
+  ],
+  "/transload-facilities/canada/quebec/groupe-tyt-logistec-quebec-city-transload": [
+    46.794337,
+    -71.32116
+  ],
+  "/transload-facilities/canada/quebec/richmond-logistics": [
+    45.664066,
+    -72.121292
+  ],
+  "/transload-facilities/canada/quebec/entreposage-plaspak-inc": [
+    45.31102,
+    -73.286036
+  ],
+  "/transload-facilities/canada/quebec/logibel-saint-lambert-de-lauzon": [
+    46.59038,
+    -71.181983
+  ],
+  "/transload-facilities/canada/quebec/rd-2000-inc": [
+    45.945603,
+    -73.421538
+  ],
+  "/transload-facilities/canada/quebec/servichem": [
+    45.403004,
+    -73.596769
+  ],
+  "/transload-facilities/canada/quebec/trac-world-freight-systems": [
+    45.403475,
+    -73.592018
+  ],
+  "/rail-service-providers/quebec/hitesi-industries-div-of-tec-gi-products-inc": [
+    45.50884,
+    -73.58781
+  ],
+  "/transload-facilities/canada/quebec/cn-partner-facility": [
+    45.647804,
+    -72.969865
+  ],
+  "/transload-facilities/canada/quebec/cn-cargoflo-montreal-qc": [
+    45.4867,
+    -73.6858
+  ],
+  "/transload-facilities/canada/quebec/cn-distribution-centre-montreal-taschereau-yard-qc": [
+    45.4739,
+    -73.6945
+  ],
+  "/transload-facilities/canada/quebec/les-grains-jp-inc": [
+    45.303846,
+    -74.296442
+  ],
+  "/transload-facilities/canada/quebec/cpkc-st-luc-tyt": [
+    45.464263,
+    -73.67608
+  ],
+  "/transload-facilities/canada/quebec/cn-cargoflo-distribution-centre-quebec-city-qc": [
+    46.873501,
+    -71.333763
+  ],
+  "/transload-facilities/canada/quebec/logistec-stevedoring": [
+    46.335456,
+    -72.545386
+  ],
+  "/transload-facilities/canada/quebec/somavrac": [
+    46.329936,
+    -72.557724
+  ],
+  "/transload-facilities/canada/quebec/distribution-upton": [
+    45.649454,
+    -72.695189
+  ],
+  "/transload-facilities/canada/quebec/transx-montreal": [
+    45.369873,
+    -74.046898
+  ],
+  "/transload-facilities/canada/quebec/bess-cargo": [
+    45.538072,
+    -71.982902
+  ],
+  "/transload-facilities/canada/saskatchewan/cn-distribution-centre-bienfait-sk": [
+    49.142679,
+    -102.808674
+  ],
+  "/transload-facilities/canada/saskatchewan/torq-instow-terminal": [
+    49.725833,
+    -108.275278
+  ],
+  "/transload-facilities/canada/saskatchewan/torq-kerrobert-terminal": [
+    51.921944,
+    -109.136111
+  ],
+  "/transload-facilities/canada/saskatchewan/altex-energy": [
+    53.128796,
+    -109.624071
+  ],
+  "/transload-facilities/canada/saskatchewan/cpkc-big-gully-torq": [
+    53.270467,
+    -109.99959
+  ],
+  "/transload-facilities/canada/saskatchewan/cn-distribution-centre-north-battleford-sk": [
+    52.765266,
+    -108.29103
+  ],
+  "/transload-facilities/canada/saskatchewan/curtis-construction-ltd": [
+    50.523599,
+    -104.641142
+  ],
+  "/transload-facilities/canada/saskatchewan/indecom-rigging": [
+    50.482968,
+    -104.563658
+  ],
+  "/transload-facilities/canada/saskatchewan/transx-regina": [
+    50.482324,
+    -104.564294
+  ],
+  "/transload-facilities/canada/saskatchewan/cn-metals-distribution-centre-saskatoon-sk": [
+    52.1218,
+    -106.6451
+  ],
+  "/transload-facilities/canada/saskatchewan/cpkc-saskatoon-arrow": [
+    52.13123,
+    -106.586531
+  ],
+  "/transload-facilities/canada/saskatchewan/transx-saskatoon": [
+    52.150165,
+    -106.666552
+  ],
+  "/transload-facilities/canada/saskatchewan/cpkc-unity-simba": [
+    52.454766,
+    -109.180863
+  ],
+  "/transload-facilities/canada/saskatchewan/torq-transloading": [
+    52.4429,
+    -109.1328
+  ],
+  "/transload-facilities/texas/access-world-usa-llc": [
+    29.7785,
+    -94.88607
+  ],
+  "/transload-facilities/texas/county-line-rail": [
+    29.88234,
+    -94.93279
+  ],
+  "/transload-facilities/texas/palmer-logistics-ameriport-4505": [
+    29.765228535871,
+    -94.882026722134
+  ],
+  "/transload-facilities/texas/palmer-logistics-ameriport-5121": [
+    29.774123327701,
+    -94.887410837639
+  ],
+  "/transload-facilities/texas/palmer-logistics-delta-parkway": [
+    29.772822833514,
+    -94.889685267066
+  ],
+  "/transload-facilities/texas/palmer-logistics-grand-parkway-south": [
+    29.754391070341,
+    -94.877435786127
+  ],
+  "/transload-facilities/texas/plastic-express-houston-distribution-center": [
+    29.726253710172,
+    -94.88654434568
+  ],
+  "/rail-service-providers/texas/psc-group-baytown": [
+    29.76478,
+    -94.967457
+  ],
+  "/transload-facilities/texas/rail-logix-ameriport-industrial-park": [
+    29.746063,
+    -94.965265
+  ],
+  "/transload-facilities/texas/tgs-cedar-port-railroad-transload-terminal": [
+    29.746063,
+    -94.965265
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-baytown-2": [
+    29.76478,
+    -94.967457
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-baytown-3": [
+    29.76478,
+    -94.967457
+  ],
+  "/rail-service-providers/texas/vls-environmental-solutions-llc-houston": [
+    29.76478,
+    -94.967457
+  ],
+  "/rail-service-providers/texas/exxonmobil-refining-and-supply-company": [
+    30.084912,
+    -94.14533
+  ],
+  "/transload-facilities/texas/iron-horse-rail-beaumont-terminal": [
+    30.061697792291,
+    -94.236976743786
+  ],
+  "/rail-service-providers/texas/iron-horse-services": [
+    30.084912,
+    -94.14533
+  ],
+  "/transload-facilities/texas/port-of-beaumont": [
+    30.079367058359,
+    -94.09260895823
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-bishop": [
+    27.585254,
+    -97.797403
+  ],
+  "/rail-service-providers/texas/kelso-technologies-usa-inc": [
+    33.588022,
+    -96.190095
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-borger": [
+    35.659435,
+    -101.40236
+  ],
+  "/rail-service-providers/texas/national-electric-coil-rail-products-international-inc": [
+    25.995689,
+    -97.450848
+  ],
+  "/rail-service-providers/texas/eagle-railcar-services-channelview-texas-llc": [
+    29.793023,
+    -95.114482
+  ],
+  "/rail-service-providers/texas/union-tank-car-company": [
+    30.338215,
+    -95.090283
+  ],
+  "/rail-service-providers/texas/greenbrier-rail-services-corsicana": [
+    32.082404,
+    -96.4667
+  ],
+  "/rail-service-providers/texas/american-concrete-products-texas": [
+    32.793333,
+    -96.766513
+  ],
+  "/transload-facilities/texas/dallas-rail-park": [
+    32.716915541761,
+    -96.755951191933
+  ],
+  "/transload-facilities/texas/dallas-transfer-terminal": [
+    32.77747,
+    -96.87375
+  ],
+  "/transload-facilities/texas/harcros-chemicals-dallas-transload": [
+    32.996848,
+    -96.792113
+  ],
+  "/transload-facilities/texas/loup-railport-dallas-tx": [
+    32.71692,
+    -96.75595
+  ],
+  "/transload-facilities/texas/petra-chemical": [
+    32.86125,
+    -96.87631
+  ],
+  "/transload-facilities/texas/texas-star-warehouse-distribution": [
+    32.79019,
+    -96.75114
+  ],
+  "/transload-facilities/texas/united-states-cold-storage-dallas-south": [
+    32.771224,
+    -96.899111
+  ],
+  "/transload-facilities/texas/warehouse-specialists": [
+    32.884658419236,
+    -96.69334889241
+  ],
+  "/transload-facilities/texas/loup-railport-dayton-tx": [
+    30.010208,
+    -94.878747
+  ],
+  "/transload-facilities/texas/plastic-express-dayton-yard": [
+    30.003016339616,
+    -94.900682659308
+  ],
+  "/rail-service-providers/texas/truck-systems-rail-services-llc": [
+    30.013177,
+    -94.936004
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-deer-park": [
+    29.687279,
+    -95.115897
+  ],
+  "/transload-facilities/texas/united-states-cold-storage-denton": [
+    33.216574985169,
+    -97.180276008872
+  ],
+  "/transload-facilities/texas/r-j-corman-diboll-transload-diboll-tx": [
+    31.19375,
+    -94.79238
+  ],
+  "/transload-facilities/texas/ghmr-operations-dilley-transload-terminal": [
+    28.678201,
+    -99.174684
+  ],
+  "/transload-facilities/texas/ihr-transload-donna": [
+    26.178145814983,
+    -98.091167358992
+  ],
+  "/transload-facilities/texas/tnw-logistics-etter": [
+    36.02402,
+    -101.94882
+  ],
+  "/transload-facilities/texas/maverick-rail-park": [
+    28.77743,
+    -100.47306
+  ],
+  "/transload-facilities/texas/brokers-logistics-hawkins-rail-facility": [
+    31.765494804414,
+    -106.380797472327
+  ],
+  "/transload-facilities/texas/brokers-logistics-industrial-rail-facility": [
+    31.773272184953,
+    -106.389517425747
+  ],
+  "/transload-facilities/texas/ferza-truck-rail-llc": [
+    31.69215,
+    -106.31539
+  ],
+  "/transload-facilities/texas/jobe-materials-dyer-railyard": [
+    31.758411,
+    -106.478311
+  ],
+  "/transload-facilities/texas/stagecoach-cartage-distribution": [
+    31.75992,
+    -106.37928
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-el-paso": [
+    31.84778,
+    -106.431106
+  ],
+  "/transload-facilities/texas/truck-rail-handling-el-paso-border-facility": [
+    31.772119012555,
+    -106.469049978288
+  ],
+  "/transload-facilities/texas/rail-logix-alamo-junction": [
+    29.258997927879,
+    -98.344950573189
+  ],
+  "/transload-facilities/texas/kinder-morgan-dallas-fort-worth-rail-terminal": [
+    32.858172,
+    -97.083212
+  ],
+  "/transload-facilities/texas/twin-eagle-mission-rail-terminal-mission-rail-park": [
+    29.23481,
+    -98.30116
+  ],
+  "/transload-facilities/texas/titan-lansing-sulfur-junction-terminal": [
+    30.898709175199,
+    -102.887864875567
+  ],
+  "/rail-service-providers/texas/anchor-fabrication-ltd": [
+    32.781954,
+    -97.348573
+  ],
+  "/transload-facilities/texas/bulkmatic-fort-worth-transload": [
+    32.83688565187,
+    -97.339384764141
+  ],
+  "/transload-facilities/texas/lineage-logistics-llc": [
+    32.651810128435,
+    -97.312738140033
+  ],
+  "/transload-facilities/texas/material-transport": [
+    32.91818,
+    -97.39738
+  ],
+  "/rail-service-providers/texas/trinity-rail-saginaw-plant-025": [
+    32.781954,
+    -97.348573
+  ],
+  "/rail-service-providers/texas/trinity-rail-fort-worth-plant-4026": [
+    32.781954,
+    -97.348573
+  ],
+  "/transload-facilities/texas/united-states-cold-storage-inc": [
+    32.81988,
+    -97.32521
+  ],
+  "/rail-service-providers/texas/wabtec-manufacturing-solutions-llc": [
+    32.781954,
+    -97.348573
+  ],
+  "/transload-facilities/texas/port-freeport-railyard": [
+    28.96968,
+    -95.371389
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-freeport": [
+    28.943296,
+    -95.35607
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-freeport-2": [
+    28.943296,
+    -95.35607
+  ],
+  "/transload-facilities/texas/enstructure-houston-terminals": [
+    29.739204,
+    -95.240001
+  ],
+  "/transload-facilities/texas/loup-railport-galena-park-tx": [
+    29.73768,
+    -95.24879
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-galena-park": [
+    29.745165,
+    -95.234576
+  ],
+  "/transload-facilities/texas/ports-america-pier-39-terminal": [
+    29.308889,
+    -94.814167
+  ],
+  "/transload-facilities/texas/texas-international-terminals": [
+    29.298272,
+    -94.79297
+  ],
+  "/transload-facilities/texas/cig-logistics-gardendale": [
+    32.024476,
+    -102.357237
+  ],
+  "/transload-facilities/texas/custom-form-transportation": [
+    32.90348,
+    -96.67403
+  ],
+  "/transload-facilities/texas/gravity-rail": [
+    32.922744,
+    -96.624804
+  ],
+  "/transload-facilities/texas/warehouse-specialists-garland": [
+    32.88365,
+    -96.6795
+  ],
+  "/transload-facilities/texas/cig-logistics-harwood": [
+    29.60928215606,
+    -97.471168396311
+  ],
+  "/transload-facilities/texas/rcr-hempstead-logistics-park": [
+    30.091973,
+    -96.071648
+  ],
+  "/transload-facilities/texas/hob-railroad-and-transload": [
+    32.19427,
+    -94.83074
+  ],
+  "/transload-facilities/texas/norag-hereford-transload": [
+    34.807849054039,
+    -102.432408391045
+  ],
+  "/rail-service-providers/texas/curry-rail-services": [
+    30.02689,
+    -95.8444
+  ],
+  "/transload-facilities/texas/alltrans-terminal-companies": [
+    29.596156,
+    -95.458709
+  ],
+  "/rail-service-providers/texas/bray-controls-usa": [
+    29.785743,
+    -95.388806
+  ],
+  "/rail-service-providers/texas/dixon-eagle-a-division-of-dixon-valve-and-coupling-co": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/eci-logistics-terminal": [
+    29.85569,
+    -95.48876
+  ],
+  "/rail-service-providers/texas/ems-management": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/houston-peninsula-terminals": [
+    29.743748059077,
+    -95.111627996926
+  ],
+  "/transload-facilities/texas/jacintoport-international-terminal": [
+    29.747489891786,
+    -95.116106453058
+  ],
+  "/transload-facilities/texas/lone-star-integrated-distribution": [
+    29.771109714905,
+    -95.275554500681
+  ],
+  "/rail-service-providers/texas/midland-manufacturing": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/palmer-logistics-lathrop-street": [
+    29.766587912928,
+    -95.302233321267
+  ],
+  "/transload-facilities/texas/palmer-logistics-spikewood-drive": [
+    29.823172981445,
+    -95.252970447468
+  ],
+  "/transload-facilities/texas/pinnacle-machine-works": [
+    29.86849,
+    -95.12826
+  ],
+  "/transload-facilities/texas/qsl-houston-southside-city-docks": [
+    29.74194444,
+    -95.28527778
+  ],
+  "/rail-service-providers/texas/quality-turbocharger-components-llc": [
+    29.785743,
+    -95.388806
+  ],
+  "/rail-service-providers/texas/reagent-chemical-research-llc": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/smart-warehousing-inc": [
+    29.790712745335,
+    -95.273801299453
+  ],
+  "/rail-service-providers/texas/tmc-engineering-services": [
+    29.785743,
+    -95.388806
+  ],
+  "/rail-service-providers/texas/transco-rail-services-us-inc-houston-tx": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/w-m-dewey-son-inc": [
+    29.857241813233,
+    -95.15277732654
+  ],
+  "/transload-facilities/texas/walton-barge-terminal": [
+    29.76798008178,
+    -95.196016653351
+  ],
+  "/transload-facilities/texas/watco-houston-texas-terminal": [
+    29.75821,
+    -95.2992
+  ],
+  "/transload-facilities/texas/watco-dba-greens-port-industrial-terminal": [
+    29.74891,
+    -95.18091
+  ],
+  "/rail-service-providers/texas/watco-mechanical-services": [
+    29.785743,
+    -95.388806
+  ],
+  "/transload-facilities/texas/arrow-irving-reload": [
+    32.843719243291,
+    -96.930302365922
+  ],
+  "/transload-facilities/texas/network-logistics-irving-transload": [
+    32.842,
+    -96.9719
+  ],
+  "/transload-facilities/texas/arrow-cleburne-reload": [
+    32.406964880842,
+    -97.430449310233
+  ],
+  "/rail-service-providers/texas/tnt-railcar-services-karnack": [
+    32.66792,
+    -94.17047
+  ],
+  "/rail-service-providers/texas/aitx-railcar-services-llc-la-porte": [
+    29.667413,
+    -95.049139
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-la-porte": [
+    29.667413,
+    -95.049139
+  ],
+  "/rail-service-providers/texas/psc-group-laporte": [
+    29.667413,
+    -95.049139
+  ],
+  "/rail-service-providers/texas/palacios-marine-industrial": [
+    28.832483,
+    -96.538783
+  ],
+  "/rail-service-providers/texas/aitx-railcar-services-llc-longview": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/eagle-railcar-services-longview-texas-llc": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/flanders-cr-acquisition-inc-dba-flanders-electric-motor-service-llc": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/southwest-steel-casting-company": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-longview": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/trinity-rail-longview-plant-019": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/trinity-rail-longview-plant-200": [
+    32.520234,
+    -94.761114
+  ],
+  "/rail-service-providers/texas/compass-rail-services-llc": [
+    32.539159,
+    -94.353173
+  ],
+  "/rail-service-providers/texas/psc-group-marshall": [
+    32.539159,
+    -94.353173
+  ],
+  "/rail-service-providers/texas/on-track-railcar-services-inc-montgomery": [
+    30.390385,
+    -95.698168
+  ],
+  "/rail-service-providers/texas/red-river-coatings-llc": [
+    33.447223,
+    -94.134514
+  ],
+  "/rail-service-providers/texas/abtrex-industries-inc-orange": [
+    30.123528,
+    -93.754548
+  ],
+  "/rail-service-providers/texas/eagle-railcar-services-orange-texas-llc": [
+    30.123528,
+    -93.754548
+  ],
+  "/rail-service-providers/texas/rubber-lining-specialists-tank-car-llc": [
+    30.123528,
+    -93.754548
+  ],
+  "/transload-facilities/texas/kinder-morgan-deer-park-rail-terminal": [
+    29.692,
+    -95.2005
+  ],
+  "/transload-facilities/texas/plastic-express": [
+    29.68167,
+    -95.17029
+  ],
+  "/transload-facilities/texas/third-coast-pearland-operations": [
+    29.573935232803287,
+    -95.29281734228863
+  ],
+  "/transload-facilities/texas/pecos-transload-terminal": [
+    31.40233538663,
+    -103.56981829057
+  ],
+  "/transload-facilities/texas/bnsf-logistics-plainview-tx": [
+    34.19762,
+    -101.67867
+  ],
+  "/transload-facilities/texas/gt-omniport": [
+    29.882557,
+    -93.962562
+  ],
+  "/transload-facilities/texas/usa-rail-port-arthur": [
+    29.882557,
+    -93.962562
+  ],
+  "/transload-facilities/texas/refugio-transload-terminal": [
+    28.316944,
+    -97.276665
+  ],
+  "/transload-facilities/texas/texas-and-eastern-railroad-jaguar-transport-holdings": [
+    31.80278,
+    -95.19357
+  ],
+  "/rail-service-providers/texas/trinity-rail-saginaw-plant-192": [
+    32.865564,
+    -97.365207
+  ],
+  "/transload-facilities/texas/san-angelo-rail-port": [
+    31.478165,
+    -100.481752
+  ],
+  "/transload-facilities/texas/cig-logistics": [
+    31.18966,
+    -101.46638
+  ],
+  "/rail-service-providers/texas/greenbrier-rail-services-san-antonio": [
+    29.462809,
+    -98.524635
+  ],
+  "/transload-facilities/texas/lineage-logistics-llc-san-antonio": [
+    29.442832265852,
+    -98.415061509636
+  ],
+  "/transload-facilities/texas/southern-warehousing-distribution": [
+    29.468525,
+    -98.526352
+  ],
+  "/transload-facilities/texas/us-rail-logistics-usrl-san-antonio-tx": [
+    29.299,
+    -98.43244
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-seadrift": [
+    28.413239,
+    -96.716722
+  ],
+  "/rail-service-providers/texas/omega-industries-inc": [
+    33.628596,
+    -96.626722
+  ],
+  "/rail-service-providers/texas/emerson-automation-solutions-final-control-us-lp": [
+    29.62572,
+    -95.56574
+  ],
+  "/rail-service-providers/texas/trinityrail-sunray-plant-123": [
+    36.018383,
+    -101.824511
+  ],
+  "/rail-service-providers/texas/liberty-rail-services-inc": [
+    33.449204,
+    -94.085008
+  ],
+  "/rail-service-providers/texas/texana-tank-car-and-manufacturing-ltd": [
+    33.449204,
+    -94.085008
+  ],
+  "/rail-service-providers/texas/texana-midway-tank-cleaning-facility": [
+    33.449204,
+    -94.085008
+  ],
+  "/rail-service-providers/texas/ww-metal-products-inc": [
+    33.449204,
+    -94.085008
+  ],
+  "/rail-service-providers/texas/raven-mru-texas-city-terminal": [
+    29.433717,
+    -94.892695
+  ],
+  "/rail-service-providers/texas/transco-rail-service-field-services-texas-city-2": [
+    29.433717,
+    -94.892695
+  ],
+  "/rail-service-providers/texas/chemvalve-inc": [
+    30.095078,
+    -95.619678
+  ],
+  "/rail-service-providers/texas/martin-marietta": [
+    29.215184,
+    -99.777215
+  ],
+  "/rail-service-providers/texas/victoria-mechanical-services-inc-victoria": [
+    28.828528,
+    -96.986015
+  ],
+  "/rail-service-providers/texas/vls-environmental-solutions-victoria": [
+    28.828528,
+    -96.986015
+  ],
+  "/rail-service-providers/texas/trinity-rail-vidor-plant-117": [
+    30.128139,
+    -93.991733
+  ],
+  "/rail-service-providers/texas/progress-rail-services-waskom": [
+    32.47663,
+    -94.064559
+  ],
+  "/rail-service-providers/texas/eagle-railcar-services-wichita-falls": [
+    33.906654,
+    -98.525848
+  ],
+  "/transload-facilities/washington/port-of-longview-marine-terminals-and-warehouse-complex": [
+    46.112455091057,
+    -122.93870139524
+  ],
+  "/transload-facilities/washington/tristar-north-inc-spokane-mead": [
+    47.75248036486688,
+    -117.38336567103279
+  ],
+  "/transload-facilities/washington/port-of-olympia-marine-terminal": [
+    47.058439184869,
+    -122.90407395155
+  ],
+  "/transload-facilities/washington/oroville-reman-reload-inc": [
+    48.9333,
+    -119.43052
+  ],
+  "/transload-facilities/washington/lineage-othello": [
+    46.842468,
+    -119.173621
+  ],
+  "/transload-facilities/washington/ieds-logistics-inland-empire-distribution-systems-pasco": [
+    46.25515,
+    -119.09184
+  ],
+  "/transload-facilities/washington/lineage-pasco": [
+    46.27921658,
+    -119.0941282
+  ],
+  "/transload-facilities/washington/mid-columbia-warehouses": [
+    46.21727,
+    -119.07437
+  ],
+  "/transload-facilities/washington/tidewater-snake-river-terminal": [
+    46.22301346211,
+    -119.024480279645
+  ],
+  "/transload-facilities/washington/lineage-prosser": [
+    46.220287,
+    -119.732799
+  ],
+  "/transload-facilities/washington/sound-delivery-service-rail-transload-facility": [
+    47.182694123525,
+    -122.248692213615
+  ],
+  "/transload-facilities/washington/v-van-dyke-inc-transload-yard": [
+    47.182694123525,
+    -122.248692213615
+  ],
+  "/transload-facilities/washington/lineage-quincy-columbia-way": [
+    47.239179,
+    -119.828441
+  ]
+}

@@ -1,5 +1,6 @@
 "use client";
 
+import { bookingUrl } from "../content/booking";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -18,7 +19,7 @@ const navigation: NavItem[] = [
   { label: "Directories", entries: [["Transload facilities", "/transload-facilities"], ["Rail service providers", "/rail-service-providers"]] },
   { label: "Customers", href: "/customer-stories" },
   { label: "Resources", entries: [["Blog & whitepapers", "/blog"], ["Free tools", "/tools"], ["Conferences", "/conferences"], ["For shippers", "/for-shippers"]] },
-  { label: "Company", entries: [["About Rebulk", "/about"], ["Software integrations", "/integrations/software"], ["Hardware integrations", "/integrations/hardware"], ["Security", "/security"], ["Brand & press", "/brand"]] },
+  { label: "Company", entries: [["Technology", "/technology"], ["About Rebulk", "/about"], ["Software integrations", "/integrations/software"], ["Hardware integrations", "/integrations/hardware"], ["Security", "/security"], ["Brand & press", "/brand"]] },
 ];
 
 export function Header() {
@@ -76,9 +77,8 @@ function HeaderNavigation({ pathname }: { pathname: string }) {
             </> : <Link href={href} aria-current={pathname === href ? "page" : undefined} onClick={close}>{label}</Link>}
           </div>;
         })}
-        <Link className="button primary mobile-demo" href="/contact" onClick={close}>Book a demo <Icon name="arrow" size={16} /></Link>
       </nav>
-      <Link className="button primary header-demo" href="/contact">Book a demo <Icon name="arrow" size={16} /></Link>
+      <a className="button primary header-demo" href={bookingUrl}>Book a demo <Icon name="arrow" size={16} /></a>
     </div>
   </header>;
 }

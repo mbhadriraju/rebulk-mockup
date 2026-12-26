@@ -1,7 +1,8 @@
+import { bookingUrl } from "../content/booking";
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "./icons";
-import { productGroups, products, productHref, solutions, type ProductSlug } from "../content/platform";
+import { products, productHref, solutions, type ProductSlug } from "../content/platform";
 import { stories, storyHref } from "../content/stories";
 
 export const production = "https://rebulk.com";
@@ -55,32 +56,36 @@ export function StoryCards({ entries }: { entries: typeof stories }) {
 
 export function ProductCatalog({ name, detailed = false }: { name: string; detailed?: boolean }) {
   return <div className={detailed ? "product-catalog catalog-track" : "product-catalog"}>
-    {productGroups.map(({ name: label, description, products }) => <details name={name} key={label}>
+    {products.map(({ slug, name: label, description, capabilities, features }) => <details name={name} key={slug}>
       <summary>
         <span className="catalog-label"><strong>{label}</strong>{detailed && <span>{description}</span>}</span>
-        {detailed && <span className="catalog-count">{products.length} {products.length === 1 ? "item" : "items"}</span>}
         <Icon name="chevron" size={16} />
       </summary>
-      <ProductRows slugs={products.map(([slug]) => slug)} />
+      <div className="catalog-body">
+        {!detailed && <p>{description}</p>}
+        <ul>{capabilities.map(([title]) => <li key={title}>{title}</li>)}
+          {features.map(([id, title]) => <li key={id}>{title}</li>)}</ul>
+        <Link className="text-link" href={productHref(slug)}>Explore {label} <Icon name="arrow" size={16} /></Link>
+      </div>
     </details>)}
   </div>;
 }
 
-export function ProductRows({ slugs }: { slugs: readonly ProductSlug[] }) {
-  return <div className="product-rows">{slugs.map((slug) => {
+export function ProductRows({ recommendations }: { recommendations: Partial<Record<ProductSlug, string>> }) {
+  return <div className="product-rows">{Object.entries(recommendations).map(([slug, reason]) => {
     const product = products.find((item) => item.slug === slug);
-    return product && <Link key={slug} href={productHref(slug)}><strong>{product.name}</strong><span>{product.description}</span><Icon name="arrow" size={17} /></Link>;
+    return product && <Link key={slug} href={productHref(product.slug)}><strong>{product.name}</strong><span>{reason}</span><Icon name="arrow" size={17} /></Link>;
   })}</div>;
 }
 
-export function DemoBand({ title = "See Rebulk at work.", description = "Bring a car, load, or invoice from your operation. We'll walk through it together." }: { title?: string; description?: string }) {
-  return <section className="demo-band"><div className="shell demo-inner"><div><h2>{title.replace(/\.$/, "")}</h2><p>{description}</p></div><Action href="/contact">Book a demo</Action></div></section>;
+export function DemoBand({ title = "See Rebulk at work.", description = "Bring an example from your operation. We’ll show you how your team would handle it in Rebulk." }: { title?: string; description?: string }) {
+  return <section className="demo-band"><div className="shell demo-inner"><div><h2>{title.replace(/\.$/, "")}</h2><p>{description}</p></div><Action href={bookingUrl} external>Book a demo</Action></div></section>;
 }
 
 const footerGroups = [
   { name: "Explore", links: [["Rebulk Platform", "/platform"], ["Solutions", "/#solutions"], ["Customer stories", "/customer-stories"], ["Compare transload software", "/compare/transload-software"]] },
   { name: "Directories", links: [["Transload facilities", "/transload-facilities"], ["Rail service providers", "/rail-service-providers"], ["Claim a facility", `${production}/transload-facilities/claim`]] },
-  { name: "Company", links: [["About Rebulk", "/about"], ["Blog & whitepapers", "/blog"], ["Integrations", "/integrations/hardware"], ["Contact", "/contact"]] },
+  { name: "Company", links: [["About Rebulk", "/about"], ["Blog & whitepapers", "/blog"], ["Technology", "/technology"], ["Contact", "/contact"]] },
 ];
 
 export function Footer() {
